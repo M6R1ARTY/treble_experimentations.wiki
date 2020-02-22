@@ -28,6 +28,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Asus Zenfone 4 (ZE554KL)]]|Z01KD|✓|A|arm64|
 |[[Asus Zenfone 5 (ZE620KL)]]|X00QD|✓|A|arm64|
 |[[Asus Zenfone 5Z]]|Z01R|✓|A/B|arm64|
+|[[Asus Zenfone 6 (ZS630KL)]]|I01WD|✓|||
 |[[Asus Zenfone Go]]|Z00VD|✓ (Go)|A|arm|
 |[[Asus Zenfone Live L1]]|X00R|✓|A|arm64|
 |[[Asus Zenfone Max M1]]|X00PD|✓|A/B|arm64|
