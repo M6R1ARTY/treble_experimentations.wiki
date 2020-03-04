@@ -48,7 +48,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[BQ-mobile S-5020 Strike]]|n/a||A|arm|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
 |[[Cherry Mobile Flare S8]]|X930|✓|A/B|arm64|
+|[[Cherry Mobile Flare S8 Lite]]|n/a|✓|||
+|[[Cherry Mobile Flare S8 Max]]|X970|✓|A/B|arm64|
+|[[Cherry Mobile Flare S8 Plus]]|n/a|✓|A/B|arm64|
+|[[Cherry Mobile Flare S8 Prime]]|n/a|✓|||
 |[[Chuwi Hi9 Air]]|Hi9Air|✓|A|arm64|
+|[[Chuwi Hi9 Plus]]|Hi9Plus|✓|A|arm64|
 |[[Coolpad C558]]|k39tv1|✓ (Go)|A|arm|
 |[[Coolpad Cool Changer 1C]]|c107||A|arm64|
 |[[Coolpad Cool Changer S1]]|c105||A|arm64|
@@ -151,7 +156,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Koolnee Rainbow]]|rainbow|✓ (Go)|A|arm|
 |[[Lava Z50]]|z50|✓ (Go)|A|arm|
 |[[Leagoo M8 Pro]]|M8_Pro|✓|A|arm|
-|[[Leagoo M9 Pro]]|M9_Pro|✓|A|arm|
+|[[Leagoo M9 Pro]]|M9_Pro|✓|A|arm_binder64|
 |[[Leagoo M13]]|M13||A/B|arm64|
 |[[Leagoo Power 2]]|Power_2|✓|A|arm|
 |[[Leagoo Power 2 Pro]]||✓|||
@@ -328,6 +333,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sony Xperia XZ2 and XZ2 Compact]]|akari and apollo|✓|A/B|arm64|
 |[[Sony Xperia XZ3]]|akatsuki|✓|A/B|arm64|
 |[[Teclast M20 4G]]|M20_4G|✓|A|arm64|
+|[[Teclast M30]]|n/a|✓|A|arm64|
 |[[Tecno Camon X]]|tecno_ca7|✓|A|arm64|
 |[[Tecno POP 1s Pro (F4 Pro)]]|tecno_f4pro||A|arm|
 |[[TP-LINK Neffos C9A]]|n/a||A|arm64|
