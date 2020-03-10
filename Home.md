@@ -291,11 +291,14 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy J3 (2017)]]|j3y17lte||||
 |[[Samsung Galaxy J4]]|j4ltejx|✓|A|arm_binder64|
 |[[Samsung Galaxy J4 Plus]]|j4primelte|✓|A|arm|
-|[[Samsung Galaxy J5 (2017)]]|j5y17lte||A|arm_binder64|
+|[[Samsung Galaxy J5 (2017)]]|j5y17lte||A|arm_binder64/arm64|
 |[[Samsung Galaxy J6]]|j6ltexx|✓|A|arm_binder64|
 |[[Samsung Galaxy J6 Plus]]|j6primelte|✓|||
-|[[Samsung Galaxy J7 (2017)]]|j7y17lte||A|arm_binder64|
-|[[Samsung Galaxy J8]]|j8y18lte|✓|||
+|[[Samsung Galaxy J7 (2016)]]|j7xelte||A|arm64|
+|[[Samsung Galaxy J7 (2017)]]|j7y17lte||A|arm_binder64/arm64|
+|[[Samsung Galaxy J7 Neo]]|j7velte||A|arm64|
+|[[Samsung Galaxy J7 Prime]]|on7xelte||A|arm64|
+|[[Samsung Galaxy J8]]|j8y18lte||A|arm_binder64|
 |[[Samsung Galaxy M20]]|m20lte|✓|A|arm64|
 |[[Samsung Galaxy M30]]|m30lte|✓|||
 |[[Samsung Galaxy M30s]]|m30s|✓|A/B|arm64|
