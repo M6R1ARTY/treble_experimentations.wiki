@@ -42,11 +42,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Blackview BV9500]]|s32v63c2k_jk|✓|A|arm64|
 |[[Blackview BV9500 Plus]]|s62v71c2k_jk_eea|✓|A/B|arm64|
 |[[Blackview BV9500 Pro]]|s32v63c2k_jk_pro|✓|A|arm64|
-|[[Blackview BV9600 Pro]]|n/a|✓|A (A/B when updated to Android 9)|arm64|
+|[[Blackview BV9600 Pro]]|n/a|✓|||
 |[[BLU Vivo XL4]]|V0350WW|✓|A|arm64|
 |[[Bluboo D6]]|D6|✓|A|arm|
 |[[BQ-mobile S-5020 Strike]]|n/a||A|arm|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
+|[[Brown&Proud Brown 1 (Ovvi SK3)]]|V4701_I01||A|arm64|
 |[[Cherry Mobile Flare S8]]|X930|✓|A/B|arm64|
 |[[Cherry Mobile Flare S8 Lite]]|n/a|✓|||
 |[[Cherry Mobile Flare S8 Max]]|X970|✓|A/B|arm64|
@@ -218,6 +219,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola One Power]]|chef|✓|A/B|arm64|
 |[[Motorola One Vision]]|kane|✓|A/B|arm64|
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
+|[[MyPhone myA11]]|myA11|✓ (Go)|A|arm|
+|[[MyPhone myA12]]|myA12|✓ (Go)|A|arm|
 |[[Nokia 1]]|frt|✓ (Go)|A|arm|
 |[[Nokia 1 Plus]]|ant|✓ (Go)|A|arm|
 |[[Nokia 2.1 and 2 V]]|e2m and evw|✓ (Go)|A|arm|
