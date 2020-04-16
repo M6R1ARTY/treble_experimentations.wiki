@@ -150,6 +150,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei Y9 (2018)]]|fla|✓|A|arm64|
 |[[Infinix Hot 8]]|x650|✓|A/B|arm_binder64|
 |[[Infinix Note 5]]|x604|✓|A/B|arm64|
+|[[Infinix Note 6]]|x610|✓|A/B|arm64|
 |[[Infinix Zero 6]]|x620|✓|A/B|arm64|
 |[[INOI 2 Lite]]|n/a|✓|A|arm|
 |[[Itel A32F]]|f8007|✓ (Go)|A|arm|
@@ -157,7 +158,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Koolnee Rainbow]]|rainbow|✓ (Go)|A|arm|
 |[[Lava Z50]]|z50|✓ (Go)|A|arm|
 |[[Leagoo M8 Pro]]|M8_Pro|✓|A|arm|
-|[[Leagoo M9 Pro]]|M9_Pro|✓|A|arm_binder64|
+|[[Leagoo M9 Pro]]|M9_Pro|✓|A|arm (arm_binder64)|
 |[[Leagoo M13]]|M13||A/B|arm64|
 |[[Leagoo Power 2]]|Power_2|✓|A|arm|
 |[[Leagoo Power 2 Pro]]||✓|||
@@ -185,9 +186,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LG V35 ThinQ]]|judyp|✓|||
 |[[LG V40 ThinQ]]|judypn|✓|||
 |[[LG V50 ThinQ]]|flashlm|✓|||
-|[[Meizu 16th]]|16th||A|arm64|
 |[[Meizu 16s]]|16s||A/B|arm64|
 |[[Meizu 16T]]|16T||A/B|arm64|
+|[[Meizu 16th]]|16th||A|arm64|
 |[[Meizu 16x]]|16x||A|arm64|
 |[[Meizu M2 Mini]]|n/a||A|arm64|
 |[[Meizu Note 9]]|n/a||A|arm64|
@@ -201,7 +202,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto G6 Play]]|aljeter|✓|A|arm|
 |[[Motorola Moto G6 Plus]]|evert|✓|A/B|arm64|
 |[[Motorola Moto G7]]|river|✓|||
-|[[Motorola Moto G7 Play]]|channel|✓|||
+|[[Motorola Moto G7 Play]]|channel|✓|A/B|arm (arm_binder64)|
 |[[Motorola Moto G7 Plus]]|lake|✓|A/B|arm64|
 |[[Motorola Moto G7 Power]]|ocean|✓|A/B|arm64|
 |[[Motorola Moto G8 Play]]|lima|✓|||
@@ -221,6 +222,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
 |[[MyPhone myA11]]|myA11|✓ (Go)|A|arm|
 |[[MyPhone myA12]]|myA12|✓ (Go)|A|arm|
+|[[Nintendo Switch]]|icosa||A/B (when using Android 9 build)|arm64|
 |[[Nokia 1]]|frt|✓ (Go)|A|arm|
 |[[Nokia 1 Plus]]|ant|✓ (Go)|A|arm|
 |[[Nokia 2.1 and 2 V]]|e2m and evw|✓ (Go)|A|arm|
