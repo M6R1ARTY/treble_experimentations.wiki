@@ -272,8 +272,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Realme X2 Pro]]|rmx1931|✓|||
 |[[Realme XT]]|rmx1921|✓|A/B|arm64|
 |[[RED Hydrogen One]]|HydrogenONE|✓|A/B|arm64|
-|[[Samsung Galaxy A6 (2018)]]|n/a|✓|||
-|[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A|arm_binder64|
+|[[Samsung Galaxy A6 (2018)]]|a6lte|✓|||
+|[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy A7 (2018)]]|a7y18lte||A|arm64|
 |[[Samsung Galaxy A8 (2018)]]|jackpotlte||A|arm64|
 |[[Samsung Galaxy A8 Plus (2018)]]|jackpot2lte||A|arm64|
@@ -281,8 +281,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy A10]]|a10dd|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A20]]|a20dd|✓|A/B|arm64|
 |[[Samsung Galaxy A30]]|a30dd|✓|A/B|arm64|
-|[Samsung Galaxy A40](https://github.com/phhusson/treble_experimentations/wiki/Samsung-Galaxy-A40-(Exynos))|a40dd|✓|A/B|arm64|
+|[[Samsung Galaxy A40]]|a40dd|✓|A/B|arm64|
 |[[Samsung Galaxy A50]]|a50dd|✓|A/B|arm64|
+|[[Samsung Galaxy A60]]|a60q|✓|A/B|arm64|
 |[[Samsung Galaxy A70]]|a70dd|✓|A/B|arm64|
 |[[Samsung Galaxy A80]]|a80dd|✓|||
 |[[Samsung Galaxy A90]]|a90dd|✓|||
@@ -291,18 +292,18 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy J3 (2017)]]|j3y17lte||||
 |[[Samsung Galaxy J4]]|j4ltejx|✓|A|arm_binder64|
 |[[Samsung Galaxy J4 Plus]]|j4primelte|✓|A|arm|
-|[[Samsung Galaxy J5 (2017)]]|j5y17lte||A|arm_binder64/arm64|
+|[[Samsung Galaxy J5 (2017)]]|j5y17lte||A|arm_binder64 (arm64)|
 |[[Samsung Galaxy J6]]|j6ltexx|✓|A|arm_binder64|
 |[[Samsung Galaxy J6 Plus]]|j6primelte|✓|||
 |[[Samsung Galaxy J7 (2016)]]|j7xelte||A|arm64|
-|[[Samsung Galaxy J7 (2017)]]|j7y17lte||A|arm_binder64/arm64|
+|[[Samsung Galaxy J7 (2017)]]|j7y17lte||A|arm_binder64 (arm64)|
 |[[Samsung Galaxy J7 Neo]]|j7velte||A|arm64|
 |[[Samsung Galaxy J7 Prime]]|on7xelte||A|arm64|
 |[[Samsung Galaxy J8]]|j8y18lte||A|arm_binder64|
 |[[Samsung Galaxy M20]]|m20lte|✓|A|arm64|
 |[[Samsung Galaxy M30]]|m30lte|✓|||
-|[[Samsung Galaxy M30s]]|m30s|✓|A/B|arm64|
-|[[Samsung Galaxy M40]]|m40|✓|||
+|[[Samsung Galaxy M30s]]|m30slte|✓|A/B|arm64|
+|[[Samsung Galaxy M40]]|m40lte|✓|||
 |[[Samsung Galaxy Note 8 (Exynos)]]|greatlte||A|arm64|
 |[[Samsung Galaxy Note 8 (Snapdragon)]]|greatqlte|✓|A|arm64|
 |[[Samsung Galaxy Note 9 (Exynos)]]|crownlte|✓|A|arm64|
@@ -324,13 +325,14 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy Tab S4 10.5]]|gts4lwifi and gts4llte|✓|A|arm64|
 |[[Samsung Galaxy Tab S5e 10.5]]|gts4lvwifi and gts4lvlte|✓|||
 |[[Samsung Galaxy Tab S6 10.5]]|gts6lwifi and gts6llte|✓|||
+|[[Sharp Aquos P6 / V1]]|hd1|✓|A/B|arm64|
 |[[Sharp Aquos S2 / C10]]|ss2 / sat|✓|A/B|arm64|
 |[[Sharp Aquos S3 / D10]]|hh1 / hh6 and sd1|✓|A/B|arm64|
 |[[Sharp Aquos S3 Mini]]|sg1||A/B|arm64|
 |[[Sony Xperia 1]]|kumano|✓|A/B|arm64|
 |[[Sony Xperia 10 and 10 Plus]]|kirin and mermaid|✓|A/B|arm64|
 |[[Sony Xperia X]]|suzu||A|arm64|
-|[[Sony Xperia X Performance]]|dora||A|arm64|
+|[[Sony Xperia X Performance]]|dora||A (A/B when updated to Android 10)|arm64|
 |[[Sony Xperia XA1, XA1 Plus and XA1 Ultra]]|n/a|✓|A|arm64|
 |[[Sony Xperia XA2, XA2 Plus and XA2 Ultra]]|pioneer, voyager and discovery|✓|A/B|arm64|
 |[[Sony Xperia XZ]]|kagura||A|arm64|
@@ -358,7 +360,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Wiko Lenny5]]|w_k400|✓ (Go)|A|arm|
 |[[Wiko View Max]]|p200|✓|A|arm|
 |[[Wileyfox Swift]]|crackling||A|arm64|
-|[[Wileyfox Swift 2 (Plus) (X)]]|marmite||A|arm64|
+|[[Wileyfox Swift 2 / 2 Plus / 2 X]]|marmite||A|arm64|
 |[[Xiaomi Black Shark]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Black Shark Helo]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Black Shark 2]]|n/a|✓|A/B|arm64|
@@ -375,9 +377,11 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi 8 Pro (UD)]]|equuleus|✓|A|arm64|
 |[[Xiaomi Mi 8 SE]]|sirius|✓|A|arm64|
 |[[Xiaomi Mi 9]]|cepheus|✓|A/B|arm64|
-|[[Xiaomi Mi 9 Lite (CC9)]]|pyxis|✓|A/B|arm64|
+|[[Xiaomi Mi 9 Lite / CC9]]|pyxis|✓|A/B|arm64|
 |[[Xiaomi Mi 9 Pro 5G]]|сrux|✓|A/B|arm64|
 |[[Xiaomi Mi 9 SE]]|grus|✓|A/B|arm64|
+|[[Xiaomi Mi 10]]|umi|✓|A/B|arm64|
+|[[Xiaomi Mi 10 Pro]]|cmi|✓|A/B|arm64|
 |[[Xiaomi Mi A1]]|tissot||A/B|arm64|
 |[[Xiaomi Mi A2]]|jasmine|✓|A/B|arm64|
 |[[Xiaomi Mi A2 Lite]]|daisy|✓|A/B|arm64|
@@ -391,10 +395,10 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi MIX 3 5G]]|andromeda|✓|A/B|arm64|
 |[[Xiaomi Mi Note 2]]|scorpio||A|arm64|
 |[[Xiaomi Mi Note 3]]|jason||A|arm64|
-|[[Xiaomi Mi Note 10 (CC9 Pro)]]|tucana|✓|A/B|arm64|
+|[[Xiaomi Mi Note 10 / CC9 Pro]]|tucana|✓|A/B|arm64|
 |[[Xiaomi Mi Pad 4]]|clover|✓|A|arm64|
 |[[Xiaomi Mi Play]]|lotus||A|arm64|
-|[[Xiaomi Pocophone F1]]|beryllium|✓|A|arm64|
+|[[Xiaomi Pocophone F1 (Poco F1)]]|beryllium|✓|A|arm64|
 |[[Xiaomi Redmi 3 / 3 Pro]]|ido||A|arm64|
 |[[Xiaomi Redmi 3S / Prime / 3X]]|land||A|arm64|
 |[[Xiaomi Redmi 4 Pro / Prime]]|markw||A|arm64|
