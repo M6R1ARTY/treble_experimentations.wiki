@@ -2,33 +2,63 @@
 
 Here's a collection of available GSI ROMs, in order to keep it easy to choose what you want.
 
+## Android 11 Developer Preview
+_**Note:** Android R is in preview and may not work on all devices._
+_**Second Note:** These are Google provided GSIs and not created by phhusson._
+|ROM|Maintainer|Thread/Download|Partition Style|Architecture|
+|:-:|:-:|:-:|:-:|:-:|
+|Android 11|Google|[Download](https://developer.android.com/topic/generic-system-image/releases#android-gsi-11)|A - A/B|arm64 - x86|
+
+## Unofficial Android 11:
+|ROM|Maintainer|Thread/Download|Partition Style|Architecture|
+|:-:|:-:|:-:|:-:|:-:|
+|Android Q|erfanoabdi|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3816659) / [Telegram](https://t.me/androidqgsi) / [Download](https://mirrors.lolinet.com/firmware/gsi/)|A - A/B|arm64|
+
 
 ## Official Android 10:
 |ROM|Maintainer|Thread/Download|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
 |AOSP|phhusson|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3992559) / [Download](https://github.com/phhusson/treble_experimentations/releases)|A - A/B|arm - arm64 - binder|
 |CAOS|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/CAOS-Project)|A - A/B|arm - arm64 - binder|
-|Descendant X|Dil3mm4|[Download](https://downloads.descendant.me/) |A - A/B|arm64|
-|Google GSI| Google | [Download](https://developer.android.com/topic/generic-system-image/releases#android-gsi-10)| A - A/B| arm64 - x86|
-|Havoc| skulshady, zenixxx|[Download](https://sourceforge.net/projects/havoc-os/files/) |A - A/B|arm - arm64|
+|Descendant X|Dil3mm4|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t4064891) / [Download](https://downloads.descendant.me/)|A - A/B|arm64|
+|Havoc-OS|skulshady, zenixxx|[Download](https://sourceforge.net/projects/havoc-os/files/)|A - A/B|arm - arm64 - binder|
 
-## Android 11 Developer Preview
-_**Note:** Android R is in preview and may not work on all devices._
-_**Second Note:** These are Google provided GSIs and not created by phhusson._
-|Download|Partition Style|Architecture|
-|:-:|:-:|:-:|
-|[Here](https://developer.android.com/topic/generic-system-image/releases#android-gsi-11)|A/B|arm64 - x86|
-
+|ROM|Maintainer|Thread/Download|Partition Style|Architecture|
+|:-:|:-:|:-:|:-:|:-:|
+|Android 10|Google|[Download](https://developer.android.com/topic/generic-system-image/releases#android-gsi-10)|A - A/B|arm64 - x86|
 
 ## Unofficial Android 10:
 |ROM|Maintainer|Thread/Download|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
-|Firmware collection|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/)|A - A/B|arm - arm64 - binder|
+|AICP|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/AICP/)|A - A/B|arm - arm64 - binder|
+|AospExtended|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/AospExtended/Ten/)|A - A/B|arm - arm64 - binder|
+|AOSiP|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/AOSiP/)|A - A/B|arm - arm64 - binder|
+|AospExtended|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/AospExtended/)|A - A/B|arm - arm64 - binder|
+|ArrowOS|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/ArrowOS/)|A - A/B|arm - arm64 - binder|
+|Candy|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/CandyRoms/)|A - A/B|arm - arm64 - binder|
+|ColtOS|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/Colt%20OS/)|A - A/B|arm - arm64 - binder|
+|crDroidAndroid|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/crDRom-Project)|A - A/B|arm - arm64 - binder|
+|crDroidAndroid|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/crDroid/Ten/)|A - A/B|arm - arm64 - binder|
+|Dirty Unicorns|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/DirtyUnicorns/Ten/)|A - A/B|arm - arm64 - binder|
+|DureX|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/DureX-BETA/)|A - A/B|arm - arm64 - binder|
+|EvolutionX|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/EvolutionX/Ten/)|A - A/B|arm - arm64 - binder|
+|Havoc-OS|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/HavocOS/Ten/)|A - A/B|arm - arm64 - binder|
+|ion|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/ION/)|A - A/B|arm - arm64 - binder|
 |LineageOS|AndyYan|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t4004673) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-17.x/)|A - A/B|arm - arm64 - binder|
+|LineageOS|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/LOSQ-Project)|A - A/B|arm - arm64 - binder|
+|LineageOS|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/LineageOS/Ten/)|A - A/B|arm - arm64 - binder|
+|Magma|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/Magma/Ten/)|A - A/B|arm - arm64 - binder|
+|MSM-Xtended|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/MSM-Xtended/)|A - A/B|arm - arm64 - binder|
+|OmniROM|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/Omni/)|A - A/B|arm - arm64 - binder|
+|Pixel Experience|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/PixelExperience/Ten/)|A - A/B|arm - arm64 - binder|
+|POSP|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/PotatoProject/Ten/)|A - A/B|arm - arm64 - binder|
 |POSP|twsunset|[Download](https://drive.google.com/drive/folders/1K3TiZ8QhxaAlyNR6SA5JQyVj2hWO8-Ps)|A - A/B|arm64|
-|LOSQ|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/LOSQ-Project)|A - A/B|arm - arm64 - binder|
-|crDRom|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/crDRom-Project)|A - A/B|arm - arm64 - binder|
-|Firmware collection|Igor-s7|[Download](https://sourceforge.net/projects/amber-gsi/files/)|A - A/B|arm - arm64 - binder|
+|ResurrectionRemix|turbolukex5|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-discussion/-t4003457) / [Telegram](https://t.me/expresslukegsi) / [Download](https://sourceforge.net/projects/expressluke-gsis/files/ResurrectionRemix/Ten/)|A - A/B|arm - arm64 - binder|
+|SyberiaOS|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/Syberia/)|A - A/B|arm - arm64 - binder|
+|TitaniumOS|Igors1974|[Download](https://sourceforge.net/projects/amber-gsi/files/TitaniumOS/)|A - A/B|arm - arm64 - binder|
+
+|ROM|Maintainer|Thread/Download|Partition Style|Architecture|
+|:-:|:-:|:-:|:-:|:-:|
 |Firmware collection|Trisquel|[Download](https://sourceforge.net/projects/gsi-albus/files/arm64-aonly/android10/)|A|arm64|
 |Firmware collection|Tunahan|[Download](https://sourceforge.net/projects/tunahan-s-builds/files/gsi/)|A - A/B|arm64|
 |Android Q|erfanoabdi|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3816659) / [Telegram](https://t.me/androidqgsi) / [Download](https://mirrors.lolinet.com/firmware/gsi/)|A - A/B|arm64|
