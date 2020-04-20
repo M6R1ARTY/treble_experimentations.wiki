@@ -19,6 +19,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
 |[[Alcatel 5V 5060D]]|n/a||A|arm64|
+|[[Alcatel Pixi 4 (5) 5010D]]|n/a||A|arm|
+|[[Alcatel POP 3 5015D]]|n/a||A|arm|
 |[[Alldocube M5]]|n/a|✓|A|arm64|
 |[[Alldocube Power M3]]|n/a|✓|A|arm64|
 |[[AllView V3 Viper]]|V3_Viper|✓|A|arm64|
@@ -28,7 +30,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Asus Zenfone 4 (ZE554KL)]]|Z01KD|✓|A|arm64|
 |[[Asus Zenfone 5 (ZE620KL)]]|X00QD|✓|A|arm64|
 |[[Asus Zenfone 5Z]]|Z01R|✓|A/B|arm64|
-|[[Asus Zenfone 6 (ZS630KL)]]|I01WD|✓|||
+|[[Asus Zenfone 6 (ZS630KL)]]|I01WD|✓|A/B|arm64|
 |[[Asus Zenfone Go]]|Z00VD|✓ (Go)|A|arm|
 |[[Asus Zenfone Live L1]]|X00R|✓|A|arm64|
 |[[Asus Zenfone Max M1]]|X00PD|✓|A/B|arm64|
@@ -42,11 +44,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Blackview BV9500]]|s32v63c2k_jk|✓|A|arm64|
 |[[Blackview BV9500 Plus]]|s62v71c2k_jk_eea|✓|A/B|arm64|
 |[[Blackview BV9500 Pro]]|s32v63c2k_jk_pro|✓|A|arm64|
-|[[Blackview BV9600 Pro]]|n/a|✓|||
+|[[Blackview BV9600]]|n/a|✓|||
+|[[Blackview BV9600 Pro]]|n/a|✓|A (A/B when updated to Android 9)|arm64|
 |[[BLU Vivo XL4]]|V0350WW|✓|A|arm64|
 |[[Bluboo D6]]|D6|✓|A|arm|
-|[[BQ-mobile S-5020 Strike]]|n/a||A|arm|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
+|[[BQ-mobile S-5020 Strike]]|n/a||A|arm|
 |[[Brown&Proud Brown 1 (Ovvi SK3)]]|V4701_I01||A|arm64|
 |[[Cherry Mobile Flare S8]]|X930|✓|A/B|arm64|
 |[[Cherry Mobile Flare S8 Lite]]|n/a|✓|||
@@ -60,6 +63,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Coolpad Cool Changer S1]]|c105||A|arm64|
 |[[Cubot P20]]|p20|✓|A|arm64|
 |[[Cubot P30]]|p30|✓|||
+|[[Cubot Quest]]|n/a|✓|A/B|arm64|
 |[[Cubot X18]]|X18||||
 |[[Cubot X18 Plus]]|X18_PLUS||A|arm64|
 |[[Cubot X19]]|X19|✓|A/B|arm64|
@@ -69,12 +73,18 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[DEXP B260]]|b260|✓|A|arm|
 |[[DEXP BL250]]|bl250|✓|A|arm|
 |[[DIGMA VOX V40 3G]]|VT4055MG|✓|A (Go)|arm|
+|[[Doogee N10]]|n/a|✓|A|arm64|
+|[[Doogee N20 / Y9 Plus]]|X5|✓|||
 |[[Doogee X5]]|X5|✓|A|arm|
 |[[Doogee X5 Max]]|X5max|✓|A|arm|
 |[[Doogee X5 Max Pro]]|X5max_PRO|✓|||
 |[[Doogee X5 Pro]]|X5pro|✓|A|arm|
 |[[Doogee X50]]|X50|✓|A|arm|
+|[[Doogee X60]]|X60|✓|||
+|[[Doogee X70]]|X70|✓|||
 |[[Doogee Y8]]|Y8|✓|A/B|arm64|
+|[[Doogee Y8 Plus]]|Y8plus|✓|||
+|[[Duoqin Qin 2 Pro]]|n/a|✓|A/B|arm64|
 |[[Elephone Soldier]]|n/a|✓|A|arm64|
 |[[Elephone U Pro]]|U_Pro|✓|A/B|arm64|
 |[[Essential Phone (PH-1)]]|mata|✓|A/B|arm64|
@@ -145,7 +155,6 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei P30]]|ele|✓|A/B|arm64|
 |[[Huawei P30 Lite]]|mar|✓|A/B|arm64|
 |[[Huawei P30 Pro]]|vog|✓|A/B|arm64|
-|[[Huawei Y5 (2018)]]|||||
 |[[Huawei Y6 / Y6 Prime (2018)]]|atu|✓|A|arm64|
 |[[Huawei Y9 (2018)]]|fla|✓|A|arm64|
 |[[Infinix Hot 8]]|x650|✓|A/B|arm_binder64|
@@ -157,17 +166,24 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Jinga Start LTE]]|ji50ag1_169hp|✓|A|arm|
 |[[Koolnee Rainbow]]|rainbow|✓ (Go)|A|arm|
 |[[Lava Z50]]|z50|✓ (Go)|A|arm|
-|[[Leagoo M8 Pro]]|M8_Pro|✓|A|arm|
+|[[Leagoo M8 Pro]]|M8_Pro|✓|A|arm (arm_binder64) (arm64)|
 |[[Leagoo M9 Pro]]|M9_Pro|✓|A|arm (arm_binder64)|
-|[[Leagoo M13]]|M13||A/B|arm64|
+|[[Leagoo M11]]|M13|✓|A|arm|
+|[[Leagoo M13]]|M13|✓|A/B|arm64|
 |[[Leagoo Power 2]]|Power_2|✓|A|arm|
-|[[Leagoo Power 2 Pro]]||✓|||
+|[[Leagoo Power 2 Pro]]|n/a|✓|||
 |[[Leagoo Power 5]]|Power_5|✓|A|arm64|
+|[[Leagoo S9]]|n/a|✓|A|arm64|
+|[[Leagoo S10]]|n/a|✓|||
+|[[Leagoo S11]]|n/a|✓|||
 |[[Leagoo T8s]]|T8s|✓|A|arm64|
+|[[Leagoo T10]]|n/a|✓|||
 |[[LeEco Le 2]]|s2||A|arm64|
 |[[LeEco Le Max 2]]|x2||A|arm64|
 |[[LeEco Le Pro 3]]|zl1||A|arm64|
+|[[Lenovo K5 Note (2018)]]|L38012|✓|A|arm64|
 |[[Lenovo K5 Play]]|L38011|✓|A|arm64|
+|[[Lenovo K5 Pro]]|L38041|✓|A|arm64|
 |[[Lenovo K6 / K6 Power]]|karate||A|arm64|
 |[[Lenovo K8 Note]]|manning||A|arm64|
 |[[Lenovo P2]]|kuntao||A|arm64|
@@ -176,7 +192,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Lenovo Z5]]|jd2018|✓|A/B|arm64|
 |[[Lenovo Z5 Pro GT]]|heart|✓|A/B|arm64|
 |[[Lenovo Z5s]]|jd2019|✓|A/B|arm64|
-|[[Lenovo Z6]]|jd2020|✓|||
+|[[Lenovo Z6]]|jd2020|✓|A/B|arm64|
 |[[Lenovo Z6 Pro]]|zippo|✓|A/B|arm64|
 |[[Lenovo Z6 Youth Edition]]|kunlun2|✓|A/B|arm64|
 |[[LG G7 ThinQ]]|judyln|✓|A/B|arm64|
@@ -186,12 +202,15 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LG V35 ThinQ]]|judyp|✓|||
 |[[LG V40 ThinQ]]|judypn|✓|||
 |[[LG V50 ThinQ]]|flashlm|✓|||
-|[[Meizu 16s]]|16s||A/B|arm64|
+|[[Meizu 16s]]|16s|✓|A/B|arm64|
+|[[Meizu 16s Pro]]|n/a|✓|A/B|arm64|
 |[[Meizu 16T]]|16T||A/B|arm64|
 |[[Meizu 16th]]|16th||A|arm64|
+|[[Meizu 16th Pro]]|n/a||A|arm64|
 |[[Meizu 16x]]|16x||A|arm64|
 |[[Meizu M2 Mini]]|n/a||A|arm64|
 |[[Meizu Note 9]]|n/a||A|arm64|
+|[[Meizu X8]]|n/a|✓|A|arm64|
 |[[Motorola Moto E5]]|nora|✓|A|arm|
 |[[Motorola Moto E5 Plus]]|hannah|✓|A|arm|
 |[[Motorola Moto G5]]|cedric||A|arm64|
@@ -202,7 +221,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto G6 Play]]|aljeter|✓|A|arm|
 |[[Motorola Moto G6 Plus]]|evert|✓|A/B|arm64|
 |[[Motorola Moto G7]]|river|✓|||
-|[[Motorola Moto G7 Play]]|channel|✓|A/B|arm (arm_binder64)|
+|[[Motorola Moto G7 Play]]|channel|✓|A/B|arm_binder64|
 |[[Motorola Moto G7 Plus]]|lake|✓|A/B|arm64|
 |[[Motorola Moto G7 Power]]|ocean|✓|A/B|arm64|
 |[[Motorola Moto G8 Play]]|lima|✓|||
@@ -260,17 +279,18 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Oukitel C11 Pro]]|C11_pro|✓|A|arm64|
 |[[Oukitel K7 Power]]|K7_power|✓|A|arm64|
 |[[Oukitel K8]]|K8|✓|A|arm64|
+|[[Oukitel K9]]|K9|✓|A/B|arm64|
 |[[Prestigio Muze G5 LTE (PSP 5522)]]|n/a||A|arm|
 |[[Razer Phone]]|cheryl|✓|A/B|arm64|
-|[[Razer Phone 2]]|n/a|✓|A/B|arm64|
+|[[Razer Phone 2]]|aura|✓|A/B|arm64|
 |[[Realme 1]]|cph1861|✓|A|arm64|
 |[[Realme 2 Pro]]|rmx1801|✓|A|arm64|
 |[[Realme 3 Pro]]|rmx1851|✓|A/B|arm64|
-|[[Realme 5]]|n/a|✓|||
+|[[Realme 5]]|rmx1927|✓|||
 |[[Realme 5 Pro / Q]]|rmx1971|✓|||
 |[[Realme C2]]|rmx1946|✓|||
 |[[Realme X]]|rmx1901|✓|A/B|arm64|
-|[[Realme X2]]|n/a|✓|||
+|[[Realme X2]]|rmx1991|✓|||
 |[[Realme X2 Pro]]|rmx1931|✓|||
 |[[Realme XT]]|rmx1921|✓|A/B|arm64|
 |[[RED Hydrogen One]]|HydrogenONE|✓|A/B|arm64|
@@ -296,7 +316,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy J4 Plus]]|j4primelte|✓|A|arm|
 |[[Samsung Galaxy J5 (2017)]]|j5y17lte||A|arm_binder64 (arm64)|
 |[[Samsung Galaxy J6]]|j6ltexx|✓|A|arm_binder64|
-|[[Samsung Galaxy J6 Plus]]|j6primelte|✓|||
+|[[Samsung Galaxy J6 Plus]]|j6primelte|✓|A|arm|
 |[[Samsung Galaxy J7 (2016)]]|j7xelte||A|arm64|
 |[[Samsung Galaxy J7 (2017)]]|j7y17lte||A|arm_binder64 (arm64)|
 |[[Samsung Galaxy J7 Neo]]|j7velte||A|arm64|
@@ -316,7 +336,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy S6 and S6 Edge]]|zeroflte and zerolte||A|arm64|
 |[[Samsung Galaxy S7 and S7 Edge]]|herolte and hero2lte||A|arm64|
 |[[Samsung Galaxy S8 and S8 Plus (Exynos)]]|dreamlte and dream2lte||A|arm64|
-|[[Samsung Galaxy S9 and S9 Plus (Exynos)]]|starlte and star2lte|✓|A (A/B after updated to One UI 2.0 Beta 3)|arm64|
+|[[Samsung Galaxy S9 and S9 Plus (Exynos)]]|starlte and star2lte|✓|A (A/B after updated to One UI 2.0)|arm64|
 |[[Samsung Galaxy S9 and S9 Plus (Snapdragon)]]|starqlte/chn and star2qlte/chn|✓|A|arm64|
 |[[Samsung Galaxy S10 and S10 Plus (Exynos)]]|beyond1lte and beyond2lte|✓|A/B|arm64|
 |[[Samsung Galaxy S10 and S10 Plus (Snapdragon)]]|beyond1qlte and beyond2qlte|✓|A/B|arm64|
@@ -354,13 +374,16 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Umidigi A3 Pro]]|a3_pro||A|arm64|
 |[[Umidigi A5 Pro]]|a5_pro||A/B|arm64|
 |[[Umidigi F1 / F1 Play]]|f1 and f1_play|✓|A/B|arm64|
+|[[Umidigi One]]|n/a||||
 |[[Umidigi One Max]]|one_max||A|arm64|
 |[[Umidigi One Pro]]|one_pro||A|arm64|
+|[[Umidigi Power]]|n/a||A|arm64|
 |[[Umidigi Z2]]|z2||A|arm64|
 |[[Umidigi Z2 Pro]]|z2_pro||||
 |[[Vertex Impress Luck]]|impress_luck||A|arm|
 |[[Wiko Lenny5]]|w_k400|✓ (Go)|A|arm|
 |[[Wiko View Max]]|p200|✓|A|arm|
+|[[Wileyfox Spark / Spark Plus]]|porridge||A|arm (arm_binder64) (arm64)|
 |[[Wileyfox Swift]]|crackling||A|arm64|
 |[[Wileyfox Swift 2 / 2 Plus / 2 X]]|marmite||A|arm64|
 |[[Xiaomi Black Shark]]|n/a|✓|A/B|arm64|
@@ -417,9 +440,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi 8]]|olive|✓|A/B|arm64|
 |[[Xiaomi Redmi 8A]]|olivelite|✓|A/B|arm_binder64|
 |[[Xiaomi Redmi Go]]|tiare|✓ (Go)|A|arm|
-|[[Xiaomi Redmi K20]]|davinci|✓|A/B|arm64|
-|[[Xiaomi Redmi K20 Pro]]|raphael|✓|A/B|arm64|
+|[[Xiaomi Redmi K20 / Mi 9T]]|davinci|✓|A/B|arm64|
+|[[Xiaomi Redmi K20 Pro / Mi 9T Pro]]|raphael|✓|A/B|arm64|
 |[[Xiaomi Redmi K20 Pro Premium]]|raphaels|✓|A/B|arm64|
+|[[Xiaomi Redmi K30 / Poco X2]]|phoenix|✓|A/B|arm64|
+|[[Xiaomi Redmi K30 5G]]|picasso|✓|A/B|arm64|
+|[[Xiaomi Redmi K30 Pro / Zoom Edition]]|lmi|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 3 (Snapdragon)]]|kenzo||A|arm64|
 |[[Xiaomi Redmi Note 4 (Snapdragon)]]|mido||A|arm64|
 |[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
@@ -433,12 +459,17 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Yandex Phone]]|amber|✓|A/B|arm64|
 |[[ZTE A530]]|p639t10||A|arm64|
 |[[ZTE Axon 7]]|axon7 / ailsa_ii||A|arm64|
+|[[ZTE Axon 9 Pro]]|n/a||||
+|[[ZTE Axon 10 Pro]]|n/a||||
 |[[ZTE Blade A3 (2019)]]|z3051t|✓|A/B|arm_binder64|
 |[[ZTE Blade V9]]|p450f10||A|arm64|
 |[[ZTE Blade V9 Vita]]|p840f03||A|arm64|
+|[[ZTE Blade V10]]|n/a||A/B|arm64|
 |[[ZTE Nubia Red Magic]]|nx609j|✓|A|arm64|
 |[[ZTE Nubia Red Magic 3]]|nx629j|✓|A/B|arm64|
+|[[ZTE Nubia Z9 Max]]|nx512j||A|arm64|
+|[[ZTE Nubia Z9 Mini]]|nx511j||A|arm64|
 |[[ZTE Nubia Z17 and Z17s]]|nx563j and nx595j||A|arm64|
 |[[ZTE Nubia Z18]]|nx606j||A|arm64|
 |[[ZTE Nubia Z18 Mini]]|nx611j||A|arm64|
-|[[Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
+|[[ZUK Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
