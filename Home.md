@@ -52,10 +52,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[BQ-mobile S-5020 Strike]]|n/a||A|arm|
 |[[Brown&Proud Brown 1 (Ovvi SK3)]]|V4701_I01||A|arm64|
 |[[Cherry Mobile Flare S8]]|X930|✓|A/B|arm64|
+|[[Cherry Mobile Flare S8 Deluxe]]|n/a|✓|||
 |[[Cherry Mobile Flare S8 Lite]]|n/a|✓|||
 |[[Cherry Mobile Flare S8 Max]]|X970|✓|A/B|arm64|
 |[[Cherry Mobile Flare S8 Plus]]|n/a|✓|A/B|arm64|
 |[[Cherry Mobile Flare S8 Prime]]|n/a|✓|||
+|[[Cherry Mobile Flare S8 Pro]]|n/a|✓|||
 |[[Chuwi Hi9 Air]]|Hi9Air|✓|A|arm64|
 |[[Chuwi Hi9 Plus]]|Hi9Plus|✓|A|arm64|
 |[[Coolpad C558]]|k39tv1|✓ (Go)|A|arm|
