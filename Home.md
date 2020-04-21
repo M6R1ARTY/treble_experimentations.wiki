@@ -201,9 +201,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LG G8 ThinQ]]|alphalm|✓|A/B|arm64|
 |[[LG K7]]|m13g||A|arm|
 |[[LG V30 / V30 Plus]]|joan|✓|A|arm64|
-|[[LG V35 ThinQ]]|judyp|✓|||
-|[[LG V40 ThinQ]]|judypn|✓|||
-|[[LG V50 ThinQ]]|flashlm|✓|||
+|[[LG V35 ThinQ]]|judyp|✓||arm64|
+|[[LG V40 ThinQ]]|judypn|✓||arm64|
+|[[LG V50 ThinQ]]|flashlm|✓|A/B|arm64|
 |[[Meizu 16s]]|16s|✓|A/B|arm64|
 |[[Meizu 16s Pro]]|n/a|✓|A/B|arm64|
 |[[Meizu 16T]]|16T||A/B|arm64|
@@ -359,6 +359,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sony Xperia 10 and 10 Plus]]|kirin and mermaid|✓|A/B|arm64|
 |[[Sony Xperia X]]|suzu||A|arm64|
 |[[Sony Xperia X Performance]]|dora||A (A/B when updated to Android 10)|arm64|
+|[[Sony Xperia X1]]|n/a|✓|A/B|arm64|
 |[[Sony Xperia XA1, XA1 Plus and XA1 Ultra]]|n/a|✓|A|arm64|
 |[[Sony Xperia XA2, XA2 Plus and XA2 Ultra]]|pioneer, voyager and discovery|✓|A/B|arm64|
 |[[Sony Xperia XZ]]|kagura||A|arm64|
@@ -464,8 +465,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Yandex Phone]]|amber|✓|A/B|arm64|
 |[[ZTE A530]]|p639t10||A|arm64|
 |[[ZTE Axon 7]]|axon7 / ailsa_ii||A|arm64|
-|[[ZTE Axon 9 Pro]]|n/a||||
-|[[ZTE Axon 10 Pro]]|n/a||||
+|[[ZTE Axon 9 Pro]]|n/a|✓||arm64|
+|[[ZTE Axon 10 Pro]]|n/a|✓|A/B|arm64|
 |[[ZTE Blade A3 (2019)]]|z3051t|✓|A/B|arm_binder64|
 |[[ZTE Blade V9]]|p450f10||A|arm64|
 |[[ZTE Blade V9 Vita]]|p840f03||A|arm64|
