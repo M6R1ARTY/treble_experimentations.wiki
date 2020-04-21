@@ -282,6 +282,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Oukitel K7 Power]]|K7_power|✓|A|arm64|
 |[[Oukitel K8]]|K8|✓|A|arm64|
 |[[Oukitel K9]]|K9|✓|A/B|arm64|
+|[[Oukitel K10]]|K10|✓|||
 |[[Prestigio Muze G5 LTE (PSP 5522)]]|n/a||A|arm|
 |[[Razer Phone]]|cheryl|✓|A/B|arm64|
 |[[Razer Phone 2]]|aura|✓|A/B|arm64|
