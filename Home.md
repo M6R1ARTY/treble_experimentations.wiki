@@ -353,6 +353,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sharp Aquos S2 / C10]]|ss2 / sat|✓|A/B|arm64|
 |[[Sharp Aquos S3 / D10]]|hh1 / hh6 and sd1|✓|A/B|arm64|
 |[[Sharp Aquos S3 Mini]]|sg1||A/B|arm64|
+|[[Smartfren Andromax Q]]|rendang||||
 |[[Sony Xperia 1]]|kumano|✓|A/B|arm64|
 |[[Sony Xperia 10 and 10 Plus]]|kirin and mermaid|✓|A/B|arm64|
 |[[Sony Xperia X]]|suzu||A|arm64|
