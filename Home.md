@@ -233,11 +233,11 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto Z Play]]|addison||A|arm64|
 |[[Motorola Moto Z2 Force]]|nash|✓|A/B|arm64|
 |[[Motorola Moto Z2 Play]]|albus||A|arm64|
-|[[Motorola Moto Z3]]|messi|✓|||
+|[[Motorola Moto Z3]]|messi|✓|A/B|arm64|
 |[[Motorola Moto Z3 Play]]|beckham|✓|A/B|arm64|
-|[[Motorola Moto Z4]]|foles|✓|||
+|[[Motorola Moto Z4]]|foles|✓||arm64|
 |[[Motorola One]]|deen|✓|A/B|arm64|
-|[[Motorola One Action]]|troika|✓|||
+|[[Motorola One Action]]|troika|✓|A/B|arm64|
 |[[Motorola One Power]]|chef|✓|A/B|arm64|
 |[[Motorola One Vision]]|kane|✓|A/B|arm64|
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
@@ -328,7 +328,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy M20]]|m20lte|✓|A|arm64|
 |[[Samsung Galaxy M30]]|m30lte|✓|||
 |[[Samsung Galaxy M30s]]|m30slte|✓|A/B|arm64|
-|[[Samsung Galaxy M40]]|m40lte|✓|||
+|[[Samsung Galaxy M40]]|m40lte|✓||arm64|
 |[[Samsung Galaxy Note 8 (Exynos)]]|greatlte||A|arm64|
 |[[Samsung Galaxy Note 8 (Snapdragon)]]|greatqlte|✓|A|arm64|
 |[[Samsung Galaxy Note 9 (Exynos)]]|crownlte|✓|A|arm64|
