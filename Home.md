@@ -238,6 +238,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto Z4]]|foles|✓||arm64|
 |[[Motorola One]]|deen|✓|A/B|arm64|
 |[[Motorola One Action]]|troika|✓|A/B|arm64|
+|[[Motorola One Hyper]]|def|✓||arm64|
 |[[Motorola One Power]]|chef|✓|A/B|arm64|
 |[[Motorola One Vision]]|kane|✓|A/B|arm64|
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
