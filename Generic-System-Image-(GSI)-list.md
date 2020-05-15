@@ -19,6 +19,7 @@ _**Second Note:** These are Google provided GSIs and not created by phhusson._
 |ROM|Maintainer|Thread/Download|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
 |AOSP|phhusson|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3992559) / [Download](https://github.com/phhusson/treble_experimentations/releases)|A - A/B|arm - arm64 - binder|
+|ArrowOS|ganesh varma|[Download](https://sourceforge.net/projects/arrow-os/files/arrow-10.0/GSI/)|A|arm64|
 |CAOS|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/CAOS-Project)|A - A/B|arm - arm64 - binder|
 |Descendant X|Dil3mm4|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t4064891) / [Download](https://downloads.descendant.me/)|A - A/B|arm64|
 |Havoc-OS|skulshady, zenixxx|[Download](https://sourceforge.net/projects/havoc-os/files/)|A - A/B|arm - arm64 - binder|
