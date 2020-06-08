@@ -50,7 +50,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Bluboo D6]]|D6|✓|A|arm|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
 |[[BQ-mobile S-5020 Strike]]|n/a||A|arm|
-|[[Brown&Proud Brown 1 (Ovvi SK3)]]|V4701_I01||A|arm64|
+|[[Brown&Proud Brown 1]]|V4701_I01||A|arm64|
 |[[Cherry Mobile Flare S8]]|X930|✓|A/B|arm64|
 |[[Cherry Mobile Flare S8 Deluxe]]|n/a|✓|||
 |[[Cherry Mobile Flare S8 Lite]]|n/a|✓|||
@@ -74,9 +74,10 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[DEXP A240]]|a240|✓|A|arm|
 |[[DEXP B260]]|b260|✓|A|arm|
 |[[DEXP BL250]]|bl250|✓|A|arm|
+|[[DIGMA CITI 653]]|n/a|✓|A/B|arm64|
 |[[DIGMA VOX V40 3G]]|VT4055MG|✓|A (Go)|arm|
 |[[Doogee N10]]|n/a|✓|A|arm64|
-|[[Doogee N20 / Y9 Plus]]|X5|✓|||
+|[[Doogee N20 / Y9 Plus]]|n/a|✓|||
 |[[Doogee X5]]|X5|✓|A|arm|
 |[[Doogee X5 Max]]|X5max|✓|A|arm|
 |[[Doogee X5 Max Pro]]|X5max_PRO|✓|||
@@ -84,6 +85,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Doogee X50]]|X50|✓|A|arm|
 |[[Doogee X60]]|X60|✓|||
 |[[Doogee X70]]|X70|✓|||
+|[[Doogee Y7 Plus]]|Y7plus|✓|A|arm64|
 |[[Doogee Y8]]|Y8|✓|A/B|arm64|
 |[[Doogee Y8 Plus]]|Y8plus|✓|||
 |[[Duoqin Qin 2 Pro]]|n/a|✓|A/B|arm64|
@@ -124,6 +126,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei Honor 8 Pro]]|duk|✓|A|arm64|
 |[[Huawei Honor 9]]|stf|✓|A|arm64|
 |[[Huawei Honor 9 Lite]]|lld|✓|A|arm64|
+|[[Huawei Honor 9X]]|n/a|✓|||
+|[[Huawei Honor 9X China]]|n/a|✓|A/B|arm64|
 |[[Huawei Honor 10]]||✓|||
 |[[Huawei Honor 10 Lite]]||✓|||
 |[[Huawei Honor V8]]|knt|✓|A|arm64|
@@ -187,6 +191,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Lenovo K5 Play]]|L38011|✓|A|arm64|
 |[[Lenovo K5 Pro]]|L38041|✓|A|arm64|
 |[[Lenovo K6 / K6 Power]]|karate||A|arm64|
+|[[Lenovo K6 Note / K6 Plus]]|karatep||A|arm64|
 |[[Lenovo K8 Note]]|manning||A|arm64|
 |[[Lenovo P2]]|kuntao||A|arm64|
 |[[Lenovo S5]]|seoul|✓|A|arm64|
@@ -413,6 +418,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi 9 Pro 5G]]|сrux|✓|A/B|arm64|
 |[[Xiaomi Mi 9 SE]]|grus|✓|A/B|arm64|
 |[[Xiaomi Mi 10]]|umi|✓|A/B|arm64|
+|[[Xiaomi Mi 10 Lite Zoom]]|vangogh|✓|||
 |[[Xiaomi Mi 10 Pro]]|cmi|✓|A/B|arm64|
 |[[Xiaomi Mi A1]]|tissot||A/B|arm64|
 |[[Xiaomi Mi A2]]|jasmine|✓|A/B|arm64|
@@ -452,7 +458,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi K20 Pro Premium]]|raphaels|✓|A/B|arm64|
 |[[Xiaomi Redmi K30 / Poco X2]]|phoenix|✓|A/B|arm64|
 |[[Xiaomi Redmi K30 5G]]|picasso|✓|A/B|arm64|
-|[[Xiaomi Redmi K30 Pro / Zoom Edition]]|lmi|✓|A/B|arm64|
+|[[Xiaomi Redmi K30 Pro / Poco F2 Pro]]|lmi|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 3 (Snapdragon)]]|kenzo||A|arm64|
 |[[Xiaomi Redmi Note 4 (Snapdragon)]]|mido||A|arm64|
 |[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
@@ -462,6 +468,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 8]]|ginkgo|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8 Pro]]|begonia|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8T]]|willow|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9 / 10X 4G]]|merlin|✓|||
+|[[Xiaomi Redmi Note 9 Pro / Note 9S]]|curtana|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
 |[[Yandex Phone]]|amber|✓|A/B|arm64|
 |[[ZTE A530]]|p639t10||A|arm64|
