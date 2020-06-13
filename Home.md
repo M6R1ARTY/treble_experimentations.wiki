@@ -216,6 +216,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Meizu 16th Pro]]|n/a||A|arm64|
 |[[Meizu 16x]]|16x||A|arm64|
 |[[Meizu M2 Mini]]|n/a||A|arm64|
+|[[Meizu M8]]|n/a||A|arm64|
 |[[Meizu Note 9]]|n/a||A|arm64|
 |[[Meizu X8]]|n/a|✓|A|arm64|
 |[[Motorola Moto E5]]|nora|✓|A|arm|
