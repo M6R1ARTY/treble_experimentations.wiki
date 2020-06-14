@@ -474,7 +474,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 8 Pro]]|begonia|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8T]]|willow|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9 / 10X 4G]]|merlin|✓|||
-|[[Xiaomi Redmi Note 9 Pro / Note 9S]]|curtana|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9 Pro]]|joyeuse|✓|||
+|[[Xiaomi Redmi Note 9 Pro Max]]|excalibur|✓|||
+|[[Xiaomi Redmi Note 9S]]|curtana|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
 |[[Yandex Phone]]|amber|✓|A/B|arm64|
 |[[ZTE A530]]|p639t10||A|arm64|
