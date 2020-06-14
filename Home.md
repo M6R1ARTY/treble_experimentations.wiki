@@ -124,6 +124,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei Honor 8]]|frd|✓|A|arm64|
 |[[Huawei Honor 8 Lite]]|pra|✓|A|arm64|
 |[[Huawei Honor 8 Pro]]|duk|✓|A|arm64|
+|[[Huawei Honor 8X]]|jsn|✓|A/B|arm64|
+|[[Huawei Honor 8X Pro]]|are|✓|A/B|arm64|
 |[[Huawei Honor 9]]|stf|✓|A|arm64|
 |[[Huawei Honor 9 Lite]]|lld|✓|A|arm64|
 |[[Huawei Honor 9X]]|n/a|✓|||
@@ -301,7 +303,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Realme C2]]|rmx1946|✓|||
 |[[Realme X]]|rmx1901|✓|A/B|arm64|
 |[[Realme X2]]|rmx1991|✓|||
-|[[Realme X2 Pro]]|rmx1931|✓|||
+|[[Realme X2 Pro]]|rmx1931|✓|A/B|arm64|
 |[[Realme XT]]|rmx1921|✓|A/B|arm64|
 |[[RED Hydrogen One]]|HydrogenONE|✓|A/B|arm64|
 |[[Samsung Galaxy A6 (2018)]]|a6lte|✓|||
