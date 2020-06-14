@@ -124,7 +124,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei Honor 8]]|frd|✓|A|arm64|
 |[[Huawei Honor 8 Lite]]|pra|✓|A|arm64|
 |[[Huawei Honor 8 Pro]]|duk|✓|A|arm64|
-|[[Huawei Honor 8X]]|jsn|✓|A/B|arm64|
+|[[Huawei Honor 8X]]|jsn|✓|A (A/B when updated to EMUI 9)|arm64|
 |[[Huawei Honor 8X Pro]]|are|✓|A/B|arm64|
 |[[Huawei Honor 9]]|stf|✓|A|arm64|
 |[[Huawei Honor 9 Lite]]|lld|✓|A|arm64|
@@ -317,6 +317,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy A30]]|a30dd|✓|A/B|arm64|
 |[[Samsung Galaxy A40]]|a40dd|✓|A/B|arm64|
 |[[Samsung Galaxy A50]]|a50dd|✓|A/B|arm64|
+|[[Samsung Galaxy A51]]|a51|✓|A/B|arm64|
 |[[Samsung Galaxy A60]]|a60q|✓|A/B|arm64|
 |[[Samsung Galaxy A70]]|a70dd|✓|A/B|arm64|
 |[[Samsung Galaxy A80]]|a80dd|✓|||
@@ -355,6 +356,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy S10e (Exynos)]]|beyond0lte|✓|A/B|arm64|
 |[[Samsung Galaxy S10e (Snapdragon)]]|beyond0qlte|✓|A/B|arm64|
 |[[Samsung Galaxy Tab A 10.1]]|gtaxlwifi and gtaxllte||A|arm64|
+|[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xllte||A/B|arm_binder64|
 |[[Samsung Galaxy Tab S3 9.3]]|gts3lwifi and gts3llte||A|arm64|
 |[[Samsung Galaxy Tab S4 10.5]]|gts4lwifi and gts4llte|✓|A|arm64|
 |[[Samsung Galaxy Tab S5e 10.5]]|gts4lvwifi and gts4lvlte|✓|||
