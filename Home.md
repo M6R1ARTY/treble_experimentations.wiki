@@ -308,7 +308,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Realme X2 Pro]]|rmx1931|✓|A/B|arm64|
 |[[Realme XT]]|rmx1921|✓|A/B|arm64|
 |[[RED Hydrogen One]]|HydrogenONE|✓|A/B|arm64|
-|[[Samsung Galaxy A3 (2017)]]|a3y17ltexx||A/B|arm64|
+|[[Samsung Galaxy A3 (2017)]]|a3y17lte||A/B|arm64|
 |[[Samsung Galaxy A6 (2018)]]|a6lte|✓|||
 |[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy A7 (2018)]]|a7y18lte||A|arm64|
@@ -331,7 +331,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy J4]]|j4ltejx|✓|A|arm_binder64|
 |[[Samsung Galaxy J4 Plus]]|j4primelte|✓|A|arm|
 |[[Samsung Galaxy J5 (2017)]]|j5y17lte||A (A/B)|arm_binder64 (arm64)|
-|[[Samsung Galaxy J6]]|j6ltexx|✓|A (A/B)|arm_binder64 (arm64)|
+|[[Samsung Galaxy J6]]|j6lte|✓|A (A/B)|arm_binder64 (arm64)|
 |[[Samsung Galaxy J6 Plus]]|j6primelte|✓|A|arm|
 |[[Samsung Galaxy J7 (2016)]]|j7xelte||A (A/B)|arm64|
 |[[Samsung Galaxy J7 (2017)]]|j7y17lte||A (A/B)|arm_binder64 (arm64)|
