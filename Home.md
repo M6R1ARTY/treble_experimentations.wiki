@@ -24,19 +24,23 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Alldocube M5]]|n/a|✓|A|arm64|
 |[[Alldocube Power M3]]|n/a|✓|A|arm64|
 |[[AllView V3 Viper]]|V3_Viper|✓|A|arm64|
+|[[Amazon Kindle Fire HD 10 (2019)]]|maverick|✓|A|arm_binder64|
 |[[Asus ROG Phone (ZS600KL)]]|Z01QD|✓|A/B|arm64|
 |[[Asus ROG Phone II (ZS660KL)]]|I001D|✓|A/B|arm64|
+|[[Asus ROG Phone 3]]|I003D|✓|A/B|arm64|
 |[[Asus Zenfone 3]]|zenfone3||||
 |[[Asus Zenfone 4 (ZE554KL)]]|Z01KD|✓|A|arm64|
 |[[Asus Zenfone 5 (ZE620KL)]]|X00QD|✓|A|arm64|
 |[[Asus Zenfone 5Z]]|Z01R|✓|A/B|arm64|
 |[[Asus Zenfone 6 (ZS630KL)]]|I01WD|✓|A/B|arm64|
+|[[Asus Zenfone 7 / 7 Pro (ZS670KS/ZS671KS)]]|I002D|✓|A/B|arm64|
 |[[Asus Zenfone Go]]|Z00VD|✓ (Go)|A|arm|
 |[[Asus Zenfone Live L1]]|X00R|✓|A|arm64|
 |[[Asus Zenfone Max M1]]|X00PD|✓|A/B|arm64|
 |[[Asus Zenfone Max M2]]|X01AD|✓|A/B|arm64|
 |[[Asus Zenfone Max Pro M1]]|X00TD|✓|A|arm64|
 |[[Asus Zenfone Max Pro M2]]|X01BD|✓|A|arm64|
+|[[Barnes & Noble Nook Tablet 7]]|BNTV460|✓ (Go)|A|arm|
 |[[Barnes & Noble Nook Tablet 10.1]]|BNTV650|✓|A|arm64|
 |[[Blackview A20]]|a20|✓ (Go)|A|arm|
 |[[Blackview A60]]|a60|✓ (Go)|A|arm|
@@ -88,7 +92,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Doogee Y7 Plus]]|Y7plus|✓|A|arm64|
 |[[Doogee Y8]]|Y8|✓|A/B|arm64|
 |[[Doogee Y8 Plus]]|Y8plus|✓|||
-|[[Duoqin Qin 2 Pro]]|n/a|✓|A/B|arm64|
+|[[Duoqin Qin 2]]|sp9832e_1h10_go|✓|A/B (Go)|arm64|
+|[[Duoqin Qin 2 Pro]]|s9863a1h10|✓|A/B|arm64|
 |[[Elephone Soldier]]|n/a|✓|A|arm64|
 |[[Elephone U Pro]]|U_Pro|✓|A/B|arm64|
 |[[Essential Phone (PH-1)]]|mata|✓|A/B|arm64|
@@ -111,6 +116,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Google Pixel 3a XL]]|bonito|✓|A/B|arm64|
 |[[Google Pixel 4]]|flame|✓|A/B|arm64|
 |[[Google Pixel 4 XL]]|coral|✓|A/B|arm64|
+|[[Google Pixel 4a]]|sunfish|✓|A/B|arm64|
 |[[HomTom S99]]|n/a|✓|A|arm64|
 |[[HTC U11 Life]]|ocl|✓|A/B|arm64|
 |[[HTC U11 Plus]]|ocm|✓|A|arm64|
@@ -125,7 +131,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei Honor 8 Lite]]|pra|✓|A|arm64|
 |[[Huawei Honor 8 Pro]]|duk|✓|A|arm64|
 |[[Huawei Honor 8X]]|jsn|✓|A/B|arm64|
-|[[Huawei Honor 8X Pro]]|are|✓|A (A/B when updated to EMUI 9)|arm64|
+|[[Huawei Honor 8X Max]]|are|✓|A (A/B when updated to EMUI 9)|arm64|
 |[[Huawei Honor 9]]|stf|✓|A|arm64|
 |[[Huawei Honor 9 Lite]]|lld|✓|A|arm64|
 |[[Huawei Honor 9X]]|n/a|✓|||
@@ -138,7 +144,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei Mate 9]]|mha|✓|A|arm64|
 |[[Huawei Mate 9 Lite]]||✓|||
 |[[Huawei Mate 9 Pro]]||✓|||
-|[[Huawei Mate 10]]||✓|||
+|[[Huawei Mate 10]]|alp|✓|A|arm64|
 |[[Huawei Mate 10 Lite]]|rne|✓|A|arm64|
 |[[Huawei Mate 10 Pro]]|blanc / bla|✓|A|arm64|
 |[[Huawei Mate 20]]||✓|||
@@ -174,9 +180,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Jinga Start LTE]]|ji50ag1_169hp|✓|A|arm|
 |[[Koolnee Rainbow]]|rainbow|✓ (Go)|A|arm|
 |[[Lava Z50]]|z50|✓ (Go)|A|arm|
-|[[Leagoo M8 Pro]]|M8_Pro|✓|A|arm (arm_binder64) (arm64)|
-|[[Leagoo M9 Pro]]|M9_Pro|✓|A|arm (arm_binder64)|
-|[[Leagoo M11]]|M13|✓|A|arm|
+|[[Leagoo M8 Pro]]|M8_Pro||A|arm (arm_binder64) (arm64)|
+|[[Leagoo M9 Pro]]|M9_Pro||A|arm (arm_binder64)|
+|[[Leagoo M11]]|M11|✓|A|arm|
 |[[Leagoo M13]]|M13|✓|A/B|arm64|
 |[[Leagoo Power 2]]|Power_2|✓|A|arm|
 |[[Leagoo Power 2 Pro]]|n/a|✓|||
@@ -189,7 +195,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LeEco Le 2]]|s2||A|arm64|
 |[[LeEco Le Max 2]]|x2||A|arm64|
 |[[LeEco Le Pro 3]]|zl1||A|arm64|
-|[[Lenovo K5 Note (2018)]]|L38012|✓|A|arm64|
+|[[Lenovo K5 Note (2018) / K9 Note]]|L38012|✓|A|arm64|
 |[[Lenovo K5 Play]]|L38011|✓|A|arm64|
 |[[Lenovo K5 Pro]]|L38041|✓|A|arm64|
 |[[Lenovo K6 / K6 Power]]|karate||A|arm64|
@@ -231,7 +237,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto G6 Play]]|aljeter|✓|A|arm|
 |[[Motorola Moto G6 Plus]]|evert|✓|A/B|arm64|
 |[[Motorola Moto G7]]|river|✓|||
-|[[Motorola Moto G7 Play]]|channel|✓|A/B|arm_binder64|
+|[[Motorola Moto G7 Play]]|channel|✓|A/B|arm (arm_binder64)|
 |[[Motorola Moto G7 Plus]]|lake|✓|A/B|arm64|
 |[[Motorola Moto G7 Power]]|ocean|✓|A/B|arm64|
 |[[Motorola Moto G8 Play]]|lima|✓|||
@@ -246,10 +252,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto Z4]]|foles|✓||arm64|
 |[[Motorola One]]|deen|✓|A/B|arm64|
 |[[Motorola One Action]]|troika|✓|A/B|arm64|
-|[[Motorola One Hyper]]|def|✓||arm64|
+|[[Motorola One Hyper]]|def|✓|||
 |[[Motorola One Power]]|chef|✓|A/B|arm64|
 |[[Motorola One Vision]]|kane|✓|A/B|arm64|
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
+|[[Motorola RAZR (2020)]]|voyager|✓|A/B|arm64|
+|[[Motorola Edge and Edge Plus]]|racer and burton|✓|A/B|arm64|
 |[[MyPhone myA11]]|myA11|✓ (Go)|A|arm|
 |[[MyPhone myA12]]|myA12|✓ (Go)|A|arm|
 |[[Nintendo Switch]]|icosa||A/B (when using Android 9 build)|arm64|
@@ -302,6 +310,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Realme 3 Pro]]|rmx1851|✓|A/B|arm64|
 |[[Realme 5]]|rmx1927|✓|||
 |[[Realme 5 Pro / Q]]|rmx1971|✓|||
+|[[Realme 6]]|rmx2001|✓|A/B|arm64|
 |[[Realme C2]]|rmx1946|✓|||
 |[[Realme X]]|rmx1901|✓|A/B|arm64|
 |[[Realme X2]]|rmx1991|✓|||
@@ -348,6 +357,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy Note 9 (Snapdragon)]]|crownqlte|✓|A|arm64|
 |[[Samsung Galaxy Note 10 and 10 Plus (Exynos)]]|d1 and d2|✓|A/B|arm64|
 |[[Samsung Galaxy Note 10 and 10 Plus (Snapdragon)]]|d1q and d2q|✓|A/B|arm64|
+|[[Samsung Galaxy Note 20 and 20 Ultra (Exynos)]]|c1 and c2|✓|A/B|arm64|
+|[[Samsung Galaxy Note 20 and 20 Ultra (Snapdragon)]]|c1q and c2q|✓|A/B|arm64|
 |[[Samsung Galaxy S3 Neo]]|s3ve3g||A|arm|
 |[[Samsung Galaxy S6 and S6 Edge]]|zeroflte and zerolte||A|arm64|
 |[[Samsung Galaxy S7 and S7 Edge]]|herolte and hero2lte||A|arm64|
@@ -358,12 +369,18 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy S10 and S10 Plus (Snapdragon)]]|beyond1qlte and beyond2qlte|✓|A/B|arm64|
 |[[Samsung Galaxy S10e (Exynos)]]|beyond0lte|✓|A/B|arm64|
 |[[Samsung Galaxy S10e (Snapdragon)]]|beyond0qlte|✓|A/B|arm64|
+|[[Samsung Galaxy S20, S20 Plus and S20 Ultra (Exynos)]]|hubblex1, hubbley2 and hubblez3|✓|A/B|arm64|
+|[[Samsung Galaxy S20, S20 Plus and S20 Ultra (Snapdragon)]]|hubblex1q, hubbley2q and hubblez3q|✓|A/B|arm64|
+|[[Samsung Galaxy Tab A 8.0 (2019)]]|gtowifi and gtolte|✓|A|arm64|
 |[[Samsung Galaxy Tab A 10.1]]|gtaxlwifi and gtaxllte||A|arm64|
-|[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xllte||A/B|arm_binder64|
+|[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xllte|✓|A/B|arm_binder64|
 |[[Samsung Galaxy Tab S3 9.3]]|gts3lwifi and gts3llte||A|arm64|
 |[[Samsung Galaxy Tab S4 10.5]]|gts4lwifi and gts4llte|✓|A|arm64|
-|[[Samsung Galaxy Tab S5e 10.5]]|gts4lvwifi and gts4lvlte|✓|||
-|[[Samsung Galaxy Tab S6 10.5]]|gts6lwifi and gts6llte|✓|||
+|[[Samsung Galaxy Tab S5e 10.5]]|gts4lvwifi and gts4lvlte|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S6 10.5]]|gts6lwifi and gts6llte|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S6 Lite 10.4]]|gta4xlwifi and gta4xllte|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S7]]|gts7lwifi and gts7llte|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S7 Plus]]|gts7xlwifi and gts7xllte|✓|A/B|arm64|
 |[[Sharp Aquos P6 / V1]]|hd1|✓|A/B|arm64|
 |[[Sharp Aquos S2 / C10]]|ss2 / sat|✓|A/B|arm64|
 |[[Sharp Aquos S3 / D10]]|hh1 / hh6 and sd1|✓|A/B|arm64|
@@ -386,6 +403,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Teclast M30]]|n/a|✓|A|arm64|
 |[[Tecno Camon X]]|tecno_ca7|✓|A|arm64|
 |[[Tecno POP 1s Pro (F4 Pro)]]|tecno_f4pro||A|arm|
+|[[Tecno Spark 4 Lite (BB4K)]]|tecno_BB4K||A/B|arm32_binder64|
+|[[TINNO Rakuten Mini]]|C330|✓|A/B|arm64|
 |[[TP-LINK Neffos C9A]]|n/a||A|arm64|
 |[[Ulefone Armor 3 / 3T]]|n/a|||
 |[[Ulefone Armor 6 / 6E]]|armor_6 and armor_6e||A/B|arm64|
