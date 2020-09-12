@@ -67,6 +67,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Coolpad C558]]|k39tv1|✓ (Go)|A|arm|
 |[[Coolpad Cool Changer 1C]]|c107||A|arm64|
 |[[Coolpad Cool Changer S1]]|c105||A|arm64|
+|[[Cosmo Communicator]]|cosmo||A|arm64|
 |[[Cubot P20]]|p20|✓|A|arm64|
 |[[Cubot P30]]|p30|✓|||
 |[[Cubot Quest]]|n/a|✓|A/B|arm64|
@@ -158,8 +159,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Huawei P Smart Z]]|stk|✓|A|arm64|
 |[[Huawei P8 Lite (2017)]]|prague / pra|✓|A|arm64|
 |[[Huawei P9]]|eva|✓|A|arm64|
-|[[Huawei P9 Lite]]|vns|✓|||
-|[[Huawei P9 Plus]]|vienna / vie|✓|||
+|[[Huawei P9 Lite]]|vns|✓|A|arm64|
+|[[Huawei P9 Plus]]|vienna / vie|✓|A|arm64|
 |[[Huawei P10]]|vtr|✓|A (A/B when updated to EMUI 9)|arm64|
 |[[Huawei P10 Lite]]|was|✓|A|arm64|
 |[[Huawei P10 Plus]]|vky|✓|A (A/B when updated to EMUI 9)|arm64|
@@ -232,7 +233,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto E5 Plus]]|hannah|✓|A|arm|
 |[[Motorola Moto G5]]|cedric||A|arm64|
 |[[Motorola Moto G5 Plus]]|potter||A|arm64|
-|[[Motorola Moto G5S]]|montana||A|arm64|
+|[[Motorola Moto G5S]]|montana||A (A/B when updated to Lineage OS 17.1 based on Android 10)|arm64|
 |[[Motorola Moto G5S Plus]]|sanders||A|arm64|
 |[[Motorola Moto G6]]|ali|✓|A|arm|
 |[[Motorola Moto G6 Play]]|aljeter|✓|A|arm|
@@ -284,6 +285,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Nokia 8 Sirocco]]|a1n|✓|A/B|arm64|
 |[[Nokia 8.1 (X7)]]|pnx|✓|A/B|arm64|
 |[[Nokia 9 PureView]]|aop|✓|A/B|arm64|
+|[[Nokia C3]]|gamoraplus / gmr|✓|A/B|arm64|
 |[[Nokia X71]]|tas|✓|A/B|arm64|
 |[[OnePlus 3 / 3T]]|oneplus3||A (Support for A/B added since 26.08.2019)|arm64|
 |[[OnePlus 5]]|cheeseburger|✓|A|arm64|
