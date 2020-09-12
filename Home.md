@@ -227,6 +227,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Meizu M8]]|n/a||A|arm64|
 |[[Meizu Note 9]]|n/a||A|arm64|
 |[[Meizu X8]]|n/a|✓|A|arm64|
+|[[Microsoft Surface Duo]]|duo|✓|A/B|arm64|
 |[[Motorola Moto E5]]|nora|✓|A|arm|
 |[[Motorola Moto E5 Plus]]|hannah|✓|A|arm|
 |[[Motorola Moto G5]]|cedric||A|arm64|
@@ -320,8 +321,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy A3 (2017)]]|a3y17lte||A/B|arm64|
 |[[Samsung Galaxy A6 (2018)]]|a6lte|✓|||
 |[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
-|[[Samsung Galaxy A7 (2018)]]|a7y18lte||A|arm64|
-|[[Samsung Galaxy A8 (2018)]]|jackpotlte||A|arm64|
+|[[Samsung Galaxy A7 (2018)]]|a7y18lte||A (A/B)|arm64|
+|[[Samsung Galaxy A8 (2018)]]|jackpotlte||A (A/B)|arm64|
 |[[Samsung Galaxy A8 Plus (2018)]]|jackpot2lte||A|arm64|
 |[[Samsung Galaxy A9 (2018)]]|a9y18qlte||||
 |[[Samsung Galaxy A10]]|a10dd|✓|A/B|arm_binder64|
@@ -381,6 +382,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy Tab S6 Lite 10.4]]|gta4xlwifi and gta4xllte|✓|A/B|arm64|
 |[[Samsung Galaxy Tab S7]]|gts7lwifi and gts7llte|✓|A/B|arm64|
 |[[Samsung Galaxy Tab S7 Plus]]|gts7xlwifi and gts7xllte|✓|A/B|arm64|
+|[[Samsung Galaxy Z Fold]]|winner|✓|A/B|arm64|
+|[[Samsung Galaxy Z Fold 2]]||✓|A/B|arm64|
+|[[Samsung Galaxy Z Flip]]|bloom|✓|A/B|arm64|
 |[[Sharp Aquos P6 / V1]]|hd1|✓|A/B|arm64|
 |[[Sharp Aquos S2 / C10]]|ss2 / sat|✓|A/B|arm64|
 |[[Sharp Aquos S3 / D10]]|hh1 / hh6 and sd1|✓|A/B|arm64|
@@ -401,6 +405,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sony Xperia Z5]]|sumire||||
 |[[Teclast M20 4G]]|M20_4G|✓|A|arm64|
 |[[Teclast M30]]|n/a|✓|A|arm64|
+|[[Teclast P10HD]]|P10_HD||A/B|arm64|
 |[[Tecno Camon X]]|tecno_ca7|✓|A|arm64|
 |[[Tecno POP 1s Pro (F4 Pro)]]|tecno_f4pro||A|arm|
 |[[Tecno Spark 4 Lite (BB4K)]]|tecno_BB4K||A/B|arm32_binder64|
