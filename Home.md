@@ -79,10 +79,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[DEXP A240]]|a240|✓|A|arm|
 |[[DEXP B260]]|b260|✓|A|arm|
 |[[DEXP BL250]]|bl250|✓|A|arm|
+|[[DEXP GL355]]|gl355|✓|A|arm|
 |[[DIGMA CITI 653]]|n/a|✓|A/B|arm64|
 |[[DIGMA VOX V40 3G]]|VT4055MG|✓|A (Go)|arm|
 |[[Doogee N10]]|n/a|✓|A|arm64|
 |[[Doogee N20 / Y9 Plus]]|n/a|✓|||
+|[[Doogee N100]]|n/a|✓|A/B|arm64|
 |[[Doogee X5]]|X5|✓|A|arm|
 |[[Doogee X5 Max]]|X5max|✓|A|arm|
 |[[Doogee X5 Max Pro]]|X5max_PRO|✓|||
@@ -215,8 +217,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LG G8 ThinQ]]|alphalm|✓|A/B|arm64|
 |[[LG K7]]|m13g||A|arm|
 |[[LG V30 / V30 Plus]]|joan|✓|A|arm64|
-|[[LG V35 ThinQ]]|judyp|✓||arm64|
-|[[LG V40 ThinQ]]|judypn|✓||arm64|
+|[[LG V35 ThinQ]]|judyp|✓|||
+|[[LG V40 ThinQ]]|judypn|✓|||
 |[[LG V50 ThinQ]]|flashlm|✓|A/B|arm64|
 |[[Meizu 16s]]|16s|✓|A/B|arm64|
 |[[Meizu 16s Pro]]|n/a|✓|A/B|arm64|
@@ -229,6 +231,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Meizu Note 9]]|n/a||A|arm64|
 |[[Meizu X8]]|n/a|✓|A|arm64|
 |[[Microsoft Surface Duo]]|duo|✓|A/B|arm64|
+|[[Motorola Edge and Edge Plus]]|racer and burton|✓|A/B|arm64|
 |[[Motorola Moto E5]]|nora|✓|A|arm|
 |[[Motorola Moto E5 Plus]]|hannah|✓|A|arm|
 |[[Motorola Moto G5]]|cedric||A|arm64|
@@ -259,7 +262,6 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola One Vision]]|kane|✓|A/B|arm64|
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
 |[[Motorola RAZR (2020)]]|voyager|✓|A/B|arm64|
-|[[Motorola Edge and Edge Plus]]|racer and burton|✓|A/B|arm64|
 |[[MyPhone myA11]]|myA11|✓ (Go)|A|arm|
 |[[MyPhone myA12]]|myA12|✓ (Go)|A|arm|
 |[[Nintendo Switch]]|icosa||A/B (when using Android 9 build)|arm64|
@@ -298,13 +300,15 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[OnePlus 7T Pro]]|hotdog|✓|A/B|arm64|
 |[[OnePlus 8]]|instantnoodlep|✓|A/B|arm64|
 |[[OnePlus 8 Pro]]|instantnoodle|✓|A/B|arm64|
-|[[Oppo R11 / R11s]]|r11|✓|A|arm64|
+|[[OPPO A5 (2020)]]|n/a|✓|A/B|arm64|
+|[[OPPO R11 / R11s]]|r11|✓|A|arm64|
 |[[Oukitel C10]]|C10|✓|A|arm|
 |[[Oukitel C11 Pro]]|C11_pro|✓|A|arm64|
 |[[Oukitel K7 Power]]|K7_power|✓|A|arm64|
 |[[Oukitel K8]]|K8|✓|A|arm64|
 |[[Oukitel K9]]|K9|✓|A/B|arm64|
 |[[Oukitel K10]]|K10|✓|||
+|[[Prestigio Muze E5 LTE (PSP 5545)]]|n/a||A|arm|
 |[[Prestigio Muze G5 LTE (PSP 5522)]]|n/a||A|arm|
 |[[Razer Phone]]|cheryl|✓|A/B|arm64|
 |[[Razer Phone 2]]|aura|✓|A/B|arm64|
@@ -314,7 +318,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Realme 5]]|rmx1927|✓|||
 |[[Realme 5 Pro / Q]]|rmx1971|✓|||
 |[[Realme 6]]|rmx2001|✓|A/B|arm64|
+|[[Realme 6 Pro]]|rmx2061|✓|A/B|arm64|
 |[[Realme C2]]|rmx1946|✓|||
+|[[Realme C3]]|rmx2021|✓|||
 |[[Realme X]]|rmx1901|✓|A/B|arm64|
 |[[Realme X2]]|rmx1991|✓|||
 |[[Realme X2 Pro]]|rmx1931|✓|A/B|arm64|
@@ -385,7 +391,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy Tab S7]]|gts7lwifi and gts7llte|✓|A/B|arm64|
 |[[Samsung Galaxy Tab S7 Plus]]|gts7xlwifi and gts7xllte|✓|A/B|arm64|
 |[[Samsung Galaxy Z Fold]]|winner|✓|A/B|arm64|
-|[[Samsung Galaxy Z Fold 2]]||✓|A/B|arm64|
+|[[Samsung Galaxy Z Fold 2]]|n/a|✓|A/B|arm64|
 |[[Samsung Galaxy Z Flip]]|bloom|✓|A/B|arm64|
 |[[Sharp Aquos P6 / V1]]|hd1|✓|A/B|arm64|
 |[[Sharp Aquos S2 / C10]]|ss2 / sat|✓|A/B|arm64|
