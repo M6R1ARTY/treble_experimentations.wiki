@@ -380,7 +380,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy S10e (Snapdragon)]]|beyond0qlte|✓|A/B|arm64|
 |[[Samsung Galaxy S20, S20 Plus and S20 Ultra (Exynos)]]|hubblex1, hubbley2 and hubblez3|✓|A/B|arm64|
 |[[Samsung Galaxy S20, S20 Plus and S20 Ultra (Snapdragon)]]|hubblex1q, hubbley2q and hubblez3q|✓|A/B|arm64|
-|[[Samsung Galaxy Tab A 8.0 (2019)]]|gtowifi and gtolte|✓|A|arm64|
+|[[Samsung Galaxy Tab A 8.0 (2019)]]|gtowifi and gtolte|✓|A (A/B after updated to One UI 2.1)|arm64|
 |[[Samsung Galaxy Tab A 10.1]]|gtaxlwifi and gtaxllte||A|arm64|
 |[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xllte|✓|A/B|arm_binder64|
 |[[Samsung Galaxy Tab S3 9.3]]|gts3lwifi and gts3llte||A|arm64|
@@ -521,8 +521,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 8]]|ginkgo|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8 Pro]]|begonia|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8T]]|willow|✓|A/B|arm64|
-|[[Xiaomi Redmi Note 9 Pro]]|joyeuse|✓|||
-|[[Xiaomi Redmi Note 9 Pro Max]]|excalibur|✓|||
+|[[Xiaomi Redmi Note 9 Pro]]|joyeuse|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9 Pro Max]]|excalibur|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9S]]|curtana|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
 |[[Yandex Phone]]|amber|✓|A/B|arm64|
