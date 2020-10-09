@@ -475,6 +475,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi Note 2]]|scorpio||A|arm64|
 |[[Xiaomi Mi Note 3]]|jason||A|arm64|
 |[[Xiaomi Mi Note 10 / CC9 Pro]]|tucana|✓|A/B|arm64|
+|[[Xiaomi Mi Note 10 Lite]]|toco|✓|A/B|arm64|
 |[[Xiaomi Mi Pad 4 / 4 Plus]]|clover|✓|A|arm64|
 |[[Xiaomi Mi Play]]|lotus||A|arm64|
 |[[Xiaomi Pocophone F1 (Poco F1)]]|beryllium|✓|A|arm64|
