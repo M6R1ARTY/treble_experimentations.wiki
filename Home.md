@@ -120,6 +120,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Google Pixel 4]]|flame|✓|A/B|arm64|
 |[[Google Pixel 4 XL]]|coral|✓|A/B|arm64|
 |[[Google Pixel 4a]]|sunfish|✓|A/B|arm64|
+|[[Google Pixel 4a 5G]]|n/a|✓|A/B|arm64|
+|[[Google Pixel 5]]|n/a|✓|A/B|arm64|
 |[[HomTom S99]]|n/a|✓|A|arm64|
 |[[HTC U11 Life]]|ocl|✓|A/B|arm64|
 |[[HTC U11 Plus]]|ocm|✓|A|arm64|
