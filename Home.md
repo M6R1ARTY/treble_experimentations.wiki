@@ -474,15 +474,15 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi Note 2]]|scorpio||A|arm64|
 |[[Xiaomi Mi Note 3]]|jason||A|arm64|
 |[[Xiaomi Mi Note 10 / CC9 Pro]]|tucana|✓|A/B|arm64|
-|[[Xiaomi Mi Pad 4]]|clover|✓|A|arm64|
+|[[Xiaomi Mi Pad 4 / 4 Plus]]|clover|✓|A|arm64|
 |[[Xiaomi Mi Play]]|lotus||A|arm64|
 |[[Xiaomi Pocophone F1 (Poco F1)]]|beryllium|✓|A|arm64|
 |[[Xiaomi Pocophone M2 (Poco M2)]]|shiva|✓|||
 |[[Xiaomi Pocophone M2 Pro (Poco M2 Pro)]]|gram|✓|||
-|[[Xiaomi Pocophone X3 (Poco X3)]]|surya|✓|||
+|[[Xiaomi Pocophone X3 (Poco X3)]]|surya|✓|A/B|arm64|
 |[[Xiaomi Redmi 3 / 3 Pro]]|ido||A|arm64|
 |[[Xiaomi Redmi 3S / Prime / 3X]]|land||A|arm64|
-|[[Xiaomi Redmi 4 Pro / Prime]]|markw||A|arm64|
+|[[Xiaomi Redmi 4 Prime / Pro]]|markw||A|arm64|
 |[[Xiaomi Redmi 4A]]|rolex||A|arm64|
 |[[Xiaomi Redmi 4X]]|santoni||A|arm64|
 |[[Xiaomi Redmi 5]]|rosy||A|arm64|
@@ -491,12 +491,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi 6]]|cereus|✓|A (A/B when updated to Android 9)|arm (arm_binder64)|
 |[[Xiaomi Redmi 6 Pro]]|sakura|✓|A|arm64|
 |[[Xiaomi Redmi 6A]]|cactus|✓|A (A/B when updated to Android 9)|arm (arm_binder64)|
-|[[Xiaomi Redmi 7 / Y3]]|onc|✓|A/B|arm64|
+|[[Xiaomi Redmi 7 / Y3 (India)]]|onc|✓|A/B|arm64|
 |[[Xiaomi Redmi 7A]]|pine|✓|A/B|arm_binder64|
 |[[Xiaomi Redmi 8]]|olive|✓|A/B|arm64|
 |[[Xiaomi Redmi 8A]]|olivelite|✓|A/B|arm_binder64|
 |[[Xiaomi Redmi 8A Pro / 8A Dual]]|olivewood|✓|||
-|[[Xiaomi Redmi 9 / 9 Prime]]|lancelot|✓|||
+|[[Xiaomi Redmi 9 / Prime]]|lancelot|✓|||
 |[[Xiaomi Redmi 9A / 9AT]]|dandelion|✓|||
 |[[Xiaomi Redmi 9C]]|angelica|✓|||
 |[[Xiaomi Redmi 10X / Note 9]]|merlin|✓|||
@@ -513,13 +513,14 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 3 (Snapdragon)]]|kenzo||A|arm64|
 |[[Xiaomi Redmi Note 4 (Snapdragon)]]|mido||A|arm64|
 |[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
+|[[Xiaomi Redmi Note 5A / Prime]]|ugg|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 5A Lite]]|ugglite|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 6 Pro]]|tulip|✓|A|arm64|
 |[[Xiaomi Redmi Note 7]]|lavender|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 7 Pro]]|violet|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8]]|ginkgo|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8 Pro]]|begonia|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8T]]|willow|✓|A/B|arm64|
-|[[Xiaomi Redmi Note 9 / 10X 4G]]|merlin|✓|||
 |[[Xiaomi Redmi Note 9 Pro]]|joyeuse|✓|||
 |[[Xiaomi Redmi Note 9 Pro Max]]|excalibur|✓|||
 |[[Xiaomi Redmi Note 9S]]|curtana|✓|A/B|arm64|
