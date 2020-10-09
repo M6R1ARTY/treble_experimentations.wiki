@@ -300,6 +300,8 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[OnePlus 7T Pro]]|hotdog|✓|A/B|arm64|
 |[[OnePlus 8]]|instantnoodlep|✓|A/B|arm64|
 |[[OnePlus 8 Pro]]|instantnoodle|✓|A/B|arm64|
+|[[OnePlus Nord]]|avicii|✓|||
+|[[OnePlus Nord N10 5G]]|billie|✓|||
 |[[OPPO A5 (2020)]]|n/a|✓|A/B|arm64|
 |[[OPPO R11 / R11s]]|r11|✓|A|arm64|
 |[[Oukitel C10]]|C10|✓|A|arm|
