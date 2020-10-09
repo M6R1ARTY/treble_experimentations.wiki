@@ -477,6 +477,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi Pad 4]]|clover|✓|A|arm64|
 |[[Xiaomi Mi Play]]|lotus||A|arm64|
 |[[Xiaomi Pocophone F1 (Poco F1)]]|beryllium|✓|A|arm64|
+|[[Xiaomi Pocophone M2 (Poco M2)]]|shiva|✓|||
+|[[Xiaomi Pocophone M2 Pro (Poco M2 Pro)]]|gram|✓|||
+|[[Xiaomi Pocophone X3 (Poco X3)]]|surya|✓|||
 |[[Xiaomi Redmi 3 / 3 Pro]]|ido||A|arm64|
 |[[Xiaomi Redmi 3S / Prime / 3X]]|land||A|arm64|
 |[[Xiaomi Redmi 4 Pro / Prime]]|markw||A|arm64|
@@ -488,17 +491,25 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi 6]]|cereus|✓|A (A/B when updated to Android 9)|arm (arm_binder64)|
 |[[Xiaomi Redmi 6 Pro]]|sakura|✓|A|arm64|
 |[[Xiaomi Redmi 6A]]|cactus|✓|A (A/B when updated to Android 9)|arm (arm_binder64)|
-|[[Xiaomi Redmi 7]]|onc|✓|A/B|arm64|
+|[[Xiaomi Redmi 7 / Y3]]|onc|✓|A/B|arm64|
 |[[Xiaomi Redmi 7A]]|pine|✓|A/B|arm_binder64|
 |[[Xiaomi Redmi 8]]|olive|✓|A/B|arm64|
 |[[Xiaomi Redmi 8A]]|olivelite|✓|A/B|arm_binder64|
+|[[Xiaomi Redmi 8A Pro / 8A Dual]]|olivewood|✓|||
+|[[Xiaomi Redmi 9 / 9 Prime]]|lancelot|✓|||
+|[[Xiaomi Redmi 9A / 9AT]]|dandelion|✓|||
+|[[Xiaomi Redmi 9C]]|angelica|✓|||
+|[[Xiaomi Redmi 10X / Note 9]]|merlin|✓|||
+|[[Xiaomi Redmi 10X 5G]]|atom|✓|||
+|[[Xiaomi Redmi 10X Pro]]|bomb|✓|||
 |[[Xiaomi Redmi Go]]|tiare|✓ (Go)|A|arm|
 |[[Xiaomi Redmi K20 / Mi 9T]]|davinci|✓|A/B|arm64|
 |[[Xiaomi Redmi K20 Pro / Mi 9T Pro]]|raphael|✓|A/B|arm64|
 |[[Xiaomi Redmi K20 Pro Premium]]|raphaels|✓|A/B|arm64|
 |[[Xiaomi Redmi K30 / Poco X2]]|phoenix|✓|A/B|arm64|
-|[[Xiaomi Redmi K30 5G]]|picasso|✓|A/B|arm64|
+|[[Xiaomi Redmi K30 5G / K30i 5G]]|picasso|✓|A/B|arm64|
 |[[Xiaomi Redmi K30 Pro / Poco F2 Pro]]|lmi|✓|A/B|arm64|
+|[[Xiaomi Redmi K30 Ultra]]|cezanne|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 3 (Snapdragon)]]|kenzo||A|arm64|
 |[[Xiaomi Redmi Note 4 (Snapdragon)]]|mido||A|arm64|
 |[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
