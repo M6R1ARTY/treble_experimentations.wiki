@@ -445,6 +445,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Black Shark]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Black Shark Helo]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Black Shark 2]]|n/a|✓|A/B|arm64|
+|[[Xiaomi Black Shark 2 Pro]]|n/a|✓|A/B|arm64|
+|[[Xiaomi Black Shark 3]]|n/a|✓|A/B|arm64|
+|[[Xiaomi Black Shark 3 Pro]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Mi 3 / Mi 4]]|cancro||A|arm|
 |[[Xiaomi Mi 5]]|gemini||A|arm64|
 |[[Xiaomi Mi 5s]]|capricorn||A|arm64|
