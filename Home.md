@@ -496,10 +496,10 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi 8]]|olive|✓|A/B|arm64|
 |[[Xiaomi Redmi 8A]]|olivelite|✓|A/B|arm_binder64|
 |[[Xiaomi Redmi 8A Pro / 8A Dual]]|olivewood|✓|||
-|[[Xiaomi Redmi 9 / Prime]]|lancelot|✓|||
+|[[Xiaomi Redmi 9 / Prime]]|lancelot|✓|A/B|arm64|
 |[[Xiaomi Redmi 9A / 9AT]]|dandelion|✓|||
 |[[Xiaomi Redmi 9C]]|angelica|✓|||
-|[[Xiaomi Redmi 10X / Note 9]]|merlin|✓|||
+|[[Xiaomi Redmi 10X / Note 9]]|merlin|✓|A/B|arm64|
 |[[Xiaomi Redmi 10X 5G]]|atom|✓|||
 |[[Xiaomi Redmi 10X Pro]]|bomb|✓|||
 |[[Xiaomi Redmi Go]]|tiare|✓ (Go)|A|arm|
