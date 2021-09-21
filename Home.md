@@ -342,6 +342,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy A30]]|a30dd|✓|A/B|arm64|
 |[[Samsung Galaxy A40]]|a40dd|✓|A/B|arm64|
 |[[Samsung Galaxy A50]]|a50dd|✓|A/B|arm64|
+|[[Samsung Galaxy A50s]]|a50s|✓|A/B|arm64|
 |[[Samsung Galaxy A51]]|a51|✓|A/B|arm64|
 |[[Samsung Galaxy A60]]|a60q|✓|A/B|arm64|
 |[[Samsung Galaxy A70]]|a70dd|✓|A/B|arm64|
@@ -360,14 +361,20 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy J7 Neo]]|j7velte||A (A/B)|arm64|
 |[[Samsung Galaxy J7 Prime]]|on7xelte||A (A/B)|arm64|
 |[[Samsung Galaxy J8]]|j8y18lte||A|arm_binder64|
+|[[Samsung Galaxy M01]]|m01q|✓|A/B|arm_binder64|
+|[[Samsung Galaxy M11]]|m11q|✓|A/B|arm_binder64|
 |[[Samsung Galaxy M20]]|m20lte|✓|A|arm64|
+|[[Samsung Galaxy M21]]|m21lte|✓|A/B|arm64|
 |[[Samsung Galaxy M30]]|m30lte|✓|||
-|[[Samsung Galaxy M30s]]|m30slte|✓|A/B|arm64|
-|[[Samsung Galaxy M40]]|m40lte|✓||arm64|
+|[[Samsung Galaxy M30s]]|m30s|✓|A/B|arm64|
+|[[Samsung Galaxy M31]]|m31lte|✓|A/B|arm64|
+|[[Samsung Galaxy M31s]]|m31s|✓|A/B|arm64|
+|[[Samsung Galaxy M40]]|m40lte|✓|||
+|[[Samsung Galaxy M51]]|m51lte|✓|A/B|arm64|
 |[[Samsung Galaxy Note 8 (Exynos)]]|greatlte||A|arm64|
 |[[Samsung Galaxy Note 8 (Snapdragon)]]|greatqlte|✓|A|arm64|
-|[[Samsung Galaxy Note 9 (Exynos)]]|crownlte|✓|A|arm64|
-|[[Samsung Galaxy Note 9 (Snapdragon)]]|crownqlte|✓|A|arm64|
+|[[Samsung Galaxy Note 9 (Exynos)]]|crownlte|✓|A (A/B after updated to One UI 2.0)|arm64|
+|[[Samsung Galaxy Note 9 (Snapdragon)]]|crownqlte|✓|A (A/B after updated to One UI 2.0)|arm64|
 |[[Samsung Galaxy Note 10 and 10 Plus (Exynos)]]|d1 and d2|✓|A/B|arm64|
 |[[Samsung Galaxy Note 10 and 10 Plus (Snapdragon)]]|d1q and d2q|✓|A/B|arm64|
 |[[Samsung Galaxy Note 20 and 20 Ultra (Exynos)]]|c1 and c2|✓|A/B|arm64|
@@ -380,41 +387,63 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy S9 and S9 Plus (Snapdragon)]]|starqlte/chn and star2qlte/chn|✓|A|arm64|
 |[[Samsung Galaxy S10 and S10 Plus (Exynos)]]|beyond1lte and beyond2lte|✓|A/B|arm64|
 |[[Samsung Galaxy S10 and S10 Plus (Snapdragon)]]|beyond1qlte and beyond2qlte|✓|A/B|arm64|
+|[[Samsung Galaxy S10 Lite]]|r5q|✓|A/B|arm64|
 |[[Samsung Galaxy S10e (Exynos)]]|beyond0lte|✓|A/B|arm64|
 |[[Samsung Galaxy S10e (Snapdragon)]]|beyond0qlte|✓|A/B|arm64|
-|[[Samsung Galaxy S20, S20 Plus and S20 Ultra (Exynos)]]|hubblex1, hubbley2 and hubblez3|✓|A/B|arm64|
-|[[Samsung Galaxy S20, S20 Plus and S20 Ultra (Snapdragon)]]|hubblex1q, hubbley2q and hubblez3q|✓|A/B|arm64|
-|[[Samsung Galaxy Tab A 8.0 (2019)]]|gtowifi and gtolte|✓|A (A/B after updated to One UI 2.1)|arm64|
+|[[Samsung Galaxy S20 and S20 Plus (Exynos)]]|x1s and y2s|✓|A/B|arm64|
+|[[Samsung Galaxy S20 FE (Exynos)]]|r8s|✓|A/B|arm64|
+|[[Samsung Galaxy S20 Ultra (Exynos)]]|z3s|✓|A/B|arm64|
+|[[Samsung Galaxy S20 and S20 Plus (Snapdragon)]]|x1q and y2q|✓|A/B|arm64|
+|[[Samsung Galaxy S20 FE (Snapdragon)]]|r8q|✓|A/B|arm64|
+|[[Samsung Galaxy S20 Ultra (Snapdragon)]]|z3q|✓|A/B|arm64|
+|[[Samsung Galaxy S21 and S21 Plus (Exynos)]]|o1s and t2s|✓|A/B|arm64|
+|[[Samsung Galaxy S21 Ultra (Exynos)]]|p3s|✓|A/B|arm64|
+|[[Samsung Galaxy S21 and S21 Plus (Snapdragon)]]|o1q and t2q|✓|A/B|arm64|
+|[[Samsung Galaxy S21 Ultra (Snapdragon)]]|p3q|✓|A/B|arm64|
+|[[Samsung Galaxy Tab A 8.0 (2019)]]|gtowifi and gto|✓|A (A/B after updated to One UI 2.1)|arm64|
 |[[Samsung Galaxy Tab A 10.1]]|gtaxlwifi and gtaxllte||A|arm64|
-|[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xllte|✓|A/B|arm_binder64|
+|[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xl|✓|A/B|arm_binder64|
 |[[Samsung Galaxy Tab S3 9.3]]|gts3lwifi and gts3llte||A|arm64|
 |[[Samsung Galaxy Tab S4 10.5]]|gts4lwifi and gts4llte|✓|A|arm64|
-|[[Samsung Galaxy Tab S5e 10.5]]|gts4lvwifi and gts4lvlte|✓|A/B|arm64|
-|[[Samsung Galaxy Tab S6 10.5]]|gts6lwifi and gts6llte|✓|A/B|arm64|
-|[[Samsung Galaxy Tab S6 Lite 10.4]]|gta4xlwifi and gta4xllte|✓|A/B|arm64|
-|[[Samsung Galaxy Tab S7]]|gts7lwifi and gts7llte|✓|A/B|arm64|
-|[[Samsung Galaxy Tab S7 Plus]]|gts7xlwifi and gts7xllte|✓|A/B|arm64|
-|[[Samsung Galaxy Z Fold]]|winner|✓|A/B|arm64|
-|[[Samsung Galaxy Z Fold 2]]|n/a|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S5e]]|gts4lv and gts4lvwifi|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S6]]|gts6l and gts6lwifi|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S6 Lite]]|gta4xl and gta4xlwifi|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S7]]|gts7l and gts7lwifi|✓|A/B|arm64|
+|[[Samsung Galaxy Tab S7 Plus]]|gts7xl and gts7xlwifi|✓|A/B|arm64|
 |[[Samsung Galaxy Z Flip]]|bloom|✓|A/B|arm64|
+|[[Samsung Galaxy Z Fold 2]]|f2|✓|A/B|arm64|
 |[[Sharp Aquos P6 / V1]]|hd1|✓|A/B|arm64|
 |[[Sharp Aquos S2 / C10]]|ss2 / sat|✓|A/B|arm64|
 |[[Sharp Aquos S3 / D10]]|hh1 / hh6 and sd1|✓|A/B|arm64|
 |[[Sharp Aquos S3 Mini]]|sg1||A/B|arm64|
+|[[Sharp Aquos R2]]|LYV||A/B|arm64|
+|[[Sharp Aquos R2 Compact]]|n/a||A/B|arm64|
+|[[Sharp Aquos R3]]|NAX|✓|A/B|arm64|
+|[[Sharp Aquos Zero]]|n/a||A/B|arm64|
+|[[Sharp Aquos Zero 2]]|n/a|✓|A/B|arm64|
 |[[Smartfren Andromax Q]]|rendang||||
+|[[Smartisan Nut R1]]|trident||A/B|arm64|
 |[[Sony Xperia 1]]|kumano|✓|A/B|arm64|
+|[[Sony Xperia 1 mk2]]|pdx-203|✓|A/B|arm64|
+|[[Sony Xperia 1 mk3]]|pdx-215|✓|A/B|arm64|
+|[[Sony Xperia 5]]|bahamut|✓|A/B|arm64
+|[[Sony Xperia 5 mk2]]|pdx-206|✓|A/B|arm64|
+|[[Sony Xperia 5 mk3]]|pdx-214|✓|A/B|arm64|
 |[[Sony Xperia 10 and 10 Plus]]|kirin and mermaid|✓|A/B|arm64|
-|[[Sony Xperia X]]|suzu||A|arm64|
+|[[Sony Xperia 10 mk2]]|pdx201|✓|A/B|arm64|
+|[[Sony Xperia 10 mk3]]|n/a|✓|A/B|arm64|
+|[[Sony Xperia X]]|suzu||A (A/B when updated to Android 11)|arm64|
+|[[Sony Xperia X Compact]]|suzu||A/B|arm64|
 |[[Sony Xperia X Performance]]|dora||A (A/B when updated to Android 10)|arm64|
-|[[Sony Xperia X1]]|n/a|✓|A/B|arm64|
 |[[Sony Xperia XA1, XA1 Plus and XA1 Ultra]]|n/a|✓|A|arm64|
 |[[Sony Xperia XA2, XA2 Plus and XA2 Ultra]]|pioneer, voyager and discovery|✓|A/B|arm64|
-|[[Sony Xperia XZ]]|kagura||A|arm64|
+|[[Sony Xperia XZ]]|kagura||A (A/B when updated to Android 10)|arm64|
 |[[Sony Xperia XZ Premium]]|maple||A|arm64|
 |[[Sony Xperia XZ1 and XZ1 Compact]]|poplar and lilac|✓|A|arm64|
 |[[Sony Xperia XZ2 and XZ2 Compact]]|akari and apollo|✓|A/B|arm64|
+|[[Sony Xperia XZ2 Premium]]|aurora|✓|A/B|arm64|
 |[[Sony Xperia XZ3]]|akatsuki|✓|A/B|arm64|
-|[[Sony Xperia Z5]]|sumire||||
+|[[Sony Xperia XZs]]|keyaki||||
 |[[Teclast M20 4G]]|M20_4G||A|arm64|
 |[[Teclast M30]]|M30||A|arm64|
 |[[Teclast M30 Pro]]|M30_Pro||||
