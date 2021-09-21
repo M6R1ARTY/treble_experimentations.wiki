@@ -222,33 +222,44 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LG V35 ThinQ]]|judyp|✓|||
 |[[LG V40 ThinQ]]|judypn|✓|||
 |[[LG V50 ThinQ]]|flashlm|✓|A/B|arm64|
-|[[Meizu 16s]]|16s|✓|A/B|arm64|
-|[[Meizu 16s Pro]]|n/a|✓|A/B|arm64|
-|[[Meizu 16T]]|16T||A/B|arm64|
-|[[Meizu 16th]]|16th||A|arm64|
-|[[Meizu 16th Pro]]|n/a||A|arm64|
-|[[Meizu 16x]]|16x||A|arm64|
-|[[Meizu M2 Mini]]|n/a||A|arm64|
-|[[Meizu M8]]|n/a||A|arm64|
-|[[Meizu Note 9]]|n/a||A|arm64|
-|[[Meizu X8]]|n/a|✓|A|arm64|
+|[[Meizu 16s]]|m1971|✓|A/B|arm64|
+|[[Meizu 16s Pro]]|m1973|✓|A/B|arm64|
+|[[Meizu 16T]]|m1928|✓|A/B|arm64|
+|[[Meizu 16th]]|m1882||A|arm64|
+|[[Meizu 16th Plus]]|m1892||A|arm64|
+|[[Meizu 16x]]|m1872||A|arm64|
+|[[Meizu 16Xs]]|m1926||||
+|[[Meizu 17]]|m2081|✓|A/B|arm64|
+|[[Meizu 17 Pro]]|m2091|✓|A/B|arm64|
+|[[Meizu M2 Mini]]|mblu2||A|arm64|
+|[[Meizu M8]]|m1813||A|arm64|
+|[[Meizu Note 9]]|m1923|✓|A|arm64|
+|[[Meizu X8]]|m1852|✓|A|arm64|
+|[[Microsoft Lumia 950 XL]]|cityman||A/B|arm64|
 |[[Microsoft Surface Duo]]|duo|✓|A/B|arm64|
-|[[Motorola Edge and Edge Plus]]|racer and burton|✓|A/B|arm64|
-|[[Motorola Moto E5]]|nora|✓|A|arm|
-|[[Motorola Moto E5 Plus]]|hannah|✓|A|arm|
+|[[Motorola Edge]]|racer|✓|A/B|arm64|
+|[[Motorola Edge Plus]]|burton|✓|A/B|arm64|
+|[[Motorola Edge S]]|nio|✓|A/B|arm64|
+|[[Motorola Moto E5]]|nora||A|arm|
+|[[Motorola Moto E5 Plus]]|hannah||A|arm|
 |[[Motorola Moto G5]]|cedric||A|arm64|
 |[[Motorola Moto G5 Plus]]|potter||A|arm64|
-|[[Motorola Moto G5S]]|montana||A (A/B when updated to Lineage OS 17.1 based on Android 10)|arm64|
+|[[Motorola Moto G5S]]|montana||A (A/B when updated to Android 10)|arm64|
 |[[Motorola Moto G5S Plus]]|sanders||A|arm64|
 |[[Motorola Moto G6]]|ali|✓|A|arm|
-|[[Motorola Moto G6 Play]]|aljeter|✓|A|arm|
+|[[Motorola Moto G6 Play]]|jeter|✓|A|arm|
 |[[Motorola Moto G6 Plus]]|evert|✓|A/B|arm64|
 |[[Motorola Moto G7]]|river|✓|||
 |[[Motorola Moto G7 Play]]|channel|✓|A/B|arm (arm_binder64)|
 |[[Motorola Moto G7 Plus]]|lake|✓|A/B|arm64|
 |[[Motorola Moto G7 Power]]|ocean|✓|A/B|arm64|
+|[[Motorola Moto G8]]|rav|✓|||
 |[[Motorola Moto G8 Play]]|lima|✓|||
 |[[Motorola Moto G8 Plus]]|doha|✓|A/B|arm64|
+|[[Motorola Moto G8 Power]]|sofiar|✓|A/B|arm64|
+|[[Motorola Moto G9 Play]]|guamp|✓|A/B|arm64|
+|[[Motorola Moto G9 Plus]]|odessa|✓|A/B|arm64|
+|[[Motorola Moto G9 Power]]|cebu|✓|A/B|arm64|
 |[[Motorola Moto X4]]|payton||A/B|arm64|
 |[[Motorola Moto Z]]|griffin||A|arm64|
 |[[Motorola Moto Z Play]]|addison||A|arm64|
@@ -256,42 +267,54 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Motorola Moto Z2 Play]]|albus||A|arm64|
 |[[Motorola Moto Z3]]|messi|✓|A/B|arm64|
 |[[Motorola Moto Z3 Play]]|beckham|✓|A/B|arm64|
-|[[Motorola Moto Z4]]|foles|✓||arm64|
+|[[Motorola Moto Z4]]|foles|✓|A/B|arm64|
 |[[Motorola One]]|deen|✓|A/B|arm64|
 |[[Motorola One Action]]|troika|✓|A/B|arm64|
+|[[Motorola One Fusion+]]|liber|✓|||
 |[[Motorola One Hyper]]|def|✓|||
 |[[Motorola One Power]]|chef|✓|A/B|arm64|
 |[[Motorola One Vision]]|kane|✓|A/B|arm64|
 |[[Motorola One Zoom]]|parker|✓|A/B|arm64|
-|[[Motorola RAZR (2020)]]|voyager|✓|A/B|arm64|
+|[[Motorola Razr (2020)]]|voyager|✓|A/B|arm64|
+|[[Motorola Razr 5G]]|smith|✓|A/B|arm64|
 |[[MyPhone myA11]]|myA11|✓ (Go)|A|arm|
 |[[MyPhone myA12]]|myA12|✓ (Go)|A|arm|
 |[[Nintendo Switch]]|icosa||A/B (when using Android 9 build)|arm64|
-|[[Nokia 1]]|frt|✓ (Go)|A|arm|
-|[[Nokia 1 Plus]]|ant|✓ (Go)|A|arm|
-|[[Nokia 2.1 and 2 V]]|e2m and evw|✓ (Go)|A|arm|
-|[[Nokia 3.1]]|es2|✓|A/B|arm64|
-|[[Nokia 3.1 A and C]]|eag|✓|A/B|arm64|
-|[[Nokia 3.1 Plus]]|roo|✓|A/B|arm64|
-|[[Nokia 3.1 Plus C]]|rhd|✓|A/B|arm64|
-|[[Nokia 3.2]]|deadpool / dpl|✓|A/B|arm64|
-|[[Nokia 4.2]]|panther / pan|✓|A/B|arm64|
-|[[Nokia 5.1]]|co2|✓|A/B|arm64|
-|[[Nokia 5.1 Plus (X5)]]|pda|✓|A/B|arm64|
-|[[Nokia 6.1 / 6 (2018)]]|pl2|✓|A/B|arm64|
-|[[Nokia 6.1 Plus (X6)]]|drg|✓|A/B|arm64|
-|[[Nokia 6.2]]|starlord / sld|✓|A/B|arm64|
-|[[Nokia 7]]|c1n|✓|A/B|arm64|
-|[[Nokia 7 Plus]]|b2n|✓|A/B|arm64|
-|[[Nokia 7.1]]|ctl|✓|A/B|arm64|
-|[[Nokia 7.2]]|daredevil / ddv|✓|A/B|arm64|
-|[[Nokia 8]]|nb1||A/B|arm64|
-|[[Nokia 8 Sirocco]]|a1n|✓|A/B|arm64|
-|[[Nokia 8.1 (X7)]]|pnx|✓|A/B|arm64|
-|[[Nokia 9 PureView]]|aop|✓|A/B|arm64|
-|[[Nokia C3]]|gamoraplus / gmr|✓|A/B|arm64|
-|[[Nokia X71]]|tas|✓|A/B|arm64|
-|[[OnePlus 3 / 3T]]|oneplus3||A (Support for A/B added since 26.08.2019)|arm64|
+|[[Nokia 1]]|FRT|✓ (Go)|A|arm|
+|[[Nokia 1 Plus]]|ANT|✓ (Go)|A|arm|
+|[[Nokia 2.1 and 2 V]]|E2M and EVW|✓ (Go)|A|arm|
+|[[Nokia 2.2]]|wasp / WSP|✓|A/B|arm64|
+|[[Nokia 2.3]]|ironman / IRM|✓|A/B|arm64|
+|[[Nokia 2.4]]|wolverine / WVR|✓|A/B|arm64|
+|[[Nokia 3.1]]|essential2 / ES2|✓|A/B|arm64|
+|[[Nokia 3.1 A and C]]|EAG|✓|A/B|arm64|
+|[[Nokia 3.1 Plus]]|ROO|✓|A/B|arm64|
+|[[Nokia 3.1 Plus C]]|RHD|✓|A/B|arm64|
+|[[Nokia 3.2]]|deadpool / DPL|✓|A/B|arm64|
+|[[Nokia 3.4]]|doctorstrange / DRS|✓|A/B|arm64|
+|[[Nokia 4.2]]|panther / PAN|✓|A/B|arm64|
+|[[Nokia 5]]|ND1|✓|A (A/B when updated to Android 9)|arm64|
+|[[Nokia 5.1]]|CO2|✓|A/B|arm64|
+|[[Nokia 5.1 Plus (X5)]]|PDA|✓|A/B|arm64|
+|[[Nokia 5.3]]|CAP|✓|A/B|arm64|
+|[[Nokia 6]]|PLE|✓|A (A/B when updated to Android 9)|arm64|
+|[[Nokia 6.1 / 6 (2018)]]|plate2 / PL2|✓|A/B|arm64|
+|[[Nokia 6.1 Plus (X6)]]|dragon / DRG|✓|A/B|arm64|
+|[[Nokia 6.2]]|starlord / SLD|✓|A/B|arm64|
+|[[Nokia 7]]|C1N|✓|A/B|arm64|
+|[[Nokia 7 Plus]]|onyx / B2N|✓|A/B|arm64|
+|[[Nokia 7.1]]|crystal / CTL|✓|A/B|arm64|
+|[[Nokia 7.2]]|daredevil / DDV|✓|A/B|arm64|
+|[[Nokia 8]]|NB1||A/B|arm64|
+|[[Nokia 8 Sirocco]]|A1N|✓|A/B|arm64|
+|[[Nokia 8.1 (X7)]]|PNX|✓|A/B|arm64|
+|[[Nokia 8.3 5G]]|babygroot / BGT|✓|A/B|arm64|
+|[[Nokia 9 PureView]]|AOP|✓|A/B|arm64|
+|[[Nokia C2 Tava / C2 Tennen / 2 V Tella]]|armstrong|✓|A/B|arm64|
+|[[Nokia C3]]|gamoraplus / GMR|✓|A/B|arm64|
+|[[Nokia C5 Endi]]|paramore / PMC|✓|A/B|arm64|
+|[[Nokia X71]]|TAS|✓|A/B|arm64|
+|[[OnePlus 3 / 3T]]|oneplus3||A (support for A/B added since 26.08.2019)|arm64|
 |[[OnePlus 5]]|cheeseburger|✓|A|arm64|
 |[[OnePlus 5T]]|dumpling|✓|A|arm64|
 |[[OnePlus 6]]|enchilada|✓|A/B|arm64|
@@ -300,54 +323,87 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[OnePlus 7 Pro]]|guacamole|✓|A/B|arm64|
 |[[OnePlus 7T]]|hotdogb|✓|A/B|arm64|
 |[[OnePlus 7T Pro]]|hotdog|✓|A/B|arm64|
-|[[OnePlus 8]]|instantnoodlep|✓|A/B|arm64|
-|[[OnePlus 8 Pro]]|instantnoodle|✓|A/B|arm64|
-|[[OnePlus Nord]]|avicii|✓|||
-|[[OnePlus Nord N10 5G]]|billie|✓|||
-|[[OPPO A5 (2020)]]|n/a|✓|A/B|arm64|
+|[[OnePlus 8]]|instantnoodle|✓|A/B|arm64|
+|[[OnePlus 8 Pro]]|instantnoodlep|✓|A/B|arm64|
+|[[OnePlus 8T]]|kebab|✓|A/B|arm64|
+|[[OnePlus 9]]|lemonade|✓|A/B|arm64|
+|[[OnePlus 9 Pro]]|lemonadep|✓|A/B|arm64|
+|[[OnePlus 9R]]|lemonades|✓|A/B|arm64|
+|[[OnePlus Nord]]|avicii|✓|A/B|arm64|
+|[[OnePlus Nord CE 5G]]|n/a|✓|A/B|arm64|
+|[[OnePlus Nord N10]]|billie|✓|A/B|arm64|
+|[[OPPO A5 (2020)]]|CPH1931|✓|A/B|arm64|
 |[[OPPO R11 / R11s]]|r11|✓|A|arm64|
 |[[Oukitel C10]]|C10|✓|A|arm|
 |[[Oukitel C11 Pro]]|C11_pro|✓|A|arm64|
+|[[Oukitel C17 Pro]]|C17_pro|✓|A/B|arm64|
 |[[Oukitel K7 Power]]|K7_power|✓|A|arm64|
 |[[Oukitel K8]]|K8|✓|A|arm64|
 |[[Oukitel K9]]|K9|✓|A/B|arm64|
 |[[Oukitel K10]]|K10|✓|||
-|[[Prestigio Muze E5 LTE (PSP 5545)]]|n/a||A|arm|
-|[[Prestigio Muze G5 LTE (PSP 5522)]]|n/a||A|arm|
+|[[Oukitel WP6]]|WP6|✓|A/B|arm64|
+|[[Oukitel WP7]]|WP7|✓|A/B|arm64|
+|[[Oukitel WP10 5G]]|WP10_5G|✓|A/B|arm64|
+|[[Prestigio Muze E5 LTE (PSP 5545)]]|TL55B3L||A|arm|
+|[[Prestigio Muze G5 LTE (PSP 5522)]]|TL52B5L||A|arm|
+|[[Prestigio Muze U3 LTE (PSP 3515)]]|BW50B1L||A|arm|
+|[[Rakuten Mini]]|C330|✓|A/B|arm64|
 |[[Razer Phone]]|cheryl|✓|A/B|arm64|
 |[[Razer Phone 2]]|aura|✓|A/B|arm64|
-|[[Realme 1]]|cph1861|✓|A|arm64|
-|[[Realme 2 Pro]]|rmx1801|✓|A|arm64|
-|[[Realme 3 Pro]]|rmx1851|✓|A/B|arm64|
-|[[Realme 5]]|rmx1927|✓|||
-|[[Realme 5 Pro / Q]]|rmx1971|✓|||
-|[[Realme 6]]|rmx2001|✓|A/B|arm64|
-|[[Realme 6 Pro]]|rmx2061|✓|A/B|arm64|
-|[[Realme C2]]|rmx1946|✓|||
-|[[Realme C3]]|rmx2021|✓|||
-|[[Realme X]]|rmx1901|✓|A/B|arm64|
-|[[Realme X2]]|rmx1991|✓|||
-|[[Realme X2 Pro]]|rmx1931|✓|A/B|arm64|
-|[[Realme XT]]|rmx1921|✓|A/B|arm64|
+|[[Realme 1]]|CPH1859|✓|A|arm64|
+|[[Realme 2 Pro]]|RMX1801|✓|A|arm64|
+|[[Realme 3 / 3i]]|spartan / RMX1821|✓|A|arm64|
+|[[Realme 3 Pro]]|RMX1851|✓|A/B|arm64|
+|[[Realme 5 / 5i / 5s]]|r5x|✓|||
+|[[Realme 5 Pro / Q]]|RMX1971|✓|A/B|arm64|
+|[[Realme 6 / 6i / 6s]]|RMX2001|✓|A/B|arm64|
+|[[Realme 6 Pro]]|RMX206X|✓|A/B|arm64|
+|[[Realme 7 / Narzo 20 Pro]]|RMX2151|✓|A/B|arm64|
+|[[Realme 7 Pro]]|RMX2170|✓|A/B|arm64|
+|[[Realme 7i / Narzo 20]]|RMX2193|✓|A/B|arm64|
+|[[Realme C1]]|RMX1811|✓|A/B|arm64|
+|[[Realme C2]]|RMX1941|✓|A/B|arm64|
+|[[Realme C3 / Narzo 10A]]|RMX2020|✓|A/B|arm64|
+|[[Realme C11]]|RMX2185|✓|A/B|arm64|
+|[[Realme C12]]|RMX2189|✓|A/B|arm64|
+|[[Realme Narzo 30A]]|RMX3171|✓|A/B|arm64|
+|[[Realme U1]]|RMX1831|✓|||
+|[[Realme X]]|RMX1901|✓|A/B|arm64|
+|[[Realme X2]]|X2|✓|A/B|arm64|
+|[[Realme X2 Pro]]|RMX1931|✓|A/B|arm64|
+|[[Realme X3 / X3 SuperZoom]]|X3 / RMX2081|✓|A/B|arm64|
+|[[Realme XT]]|RMX1921|✓|A/B|arm64|
 |[[RED Hydrogen One]]|HydrogenONE|✓|A/B|arm64|
 |[[Samsung Galaxy A3 (2017)]]|a3y17lte||A/B|arm64|
-|[[Samsung Galaxy A6 (2018)]]|a6lte|✓|||
+|[[Samsung Galaxy A5 (2017)]]|a5y17lte||||
+|[[Samsung Galaxy A6 (2018)]]|a6lte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy A7 (2018)]]|a7y18lte||A|arm64|
 |[[Samsung Galaxy A8 (2018)]]|jackpotlte||A (A/B)|arm64|
 |[[Samsung Galaxy A8 Plus (2018)]]|jackpot2lte||A (A/B)|arm64|
+|[[Samsung Galaxy A8s (2019)]]|a8sqlte||||
 |[[Samsung Galaxy A9 (2018)]]|a9y18qlte||||
-|[[Samsung Galaxy A10]]|a10dd|✓|A/B|arm_binder64|
-|[[Samsung Galaxy A20]]|a20dd|✓|A/B|arm64|
-|[[Samsung Galaxy A30]]|a30dd|✓|A/B|arm64|
-|[[Samsung Galaxy A40]]|a40dd|✓|A/B|arm64|
-|[[Samsung Galaxy A50]]|a50dd|✓|A/B|arm64|
+|[[Samsung Galaxy A02s]]|a02s|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A10]]|a10|✓|A/B|arm_binder64 (arm64)|
+|[[Samsung Galaxy A10s]]|a10s|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A11]]|a11q|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A20]]|a20|✓|A/B|arm64|
+|[[Samsung Galaxy A21s]]|a21s|✓|A/B|arm64|
+|[[Samsung Galaxy A30]]|a30|✓|A/B|arm64|
+|[[Samsung Galaxy A30s]]|a30s|✓|A/B|arm64|
+|[[Samsung Galaxy A40]]|a40|✓|A/B|arm64|
+|[[Samsung Galaxy A50]]|a50|✓|A/B|arm64|
 |[[Samsung Galaxy A50s]]|a50s|✓|A/B|arm64|
 |[[Samsung Galaxy A51]]|a51|✓|A/B|arm64|
+|[[Samsung Galaxy A51 5G]]|a51x|✓|A/B|arm64|
+|[[Samsung Galaxy A52]]|a52q|✓|||
 |[[Samsung Galaxy A60]]|a60q|✓|A/B|arm64|
-|[[Samsung Galaxy A70]]|a70dd|✓|A/B|arm64|
-|[[Samsung Galaxy A80]]|a80dd|✓|||
-|[[Samsung Galaxy A90]]|a90dd|✓|||
+|[[Samsung Galaxy A70]]|a70q|✓|A/B|arm64|
+|[[Samsung Galaxy A71]]|a71q|✓|A/B|arm64|
+|[[Samsung Galaxy A71 5G]]|a71xq|✓|A/B|arm64|
+|[[Samsung Galaxy A72]]|a72q|✓|||
+|[[Samsung Galaxy A80 5G]]|r1q|✓|||
+|[[Samsung Galaxy A90 5G]]|r3q|✓|A/B|arm64|
 |[[Samsung Galaxy Fold]]|winner|✓|A/B|arm64|
 |[[Samsung Galaxy J2 Core]]|j2corelte|✓|A|arm_binder64|
 |[[Samsung Galaxy J3 (2017)]]|j3y17lte||||
@@ -360,7 +416,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy J7 (2017)]]|j7y17lte||A (A/B)|arm_binder64 (arm64)|
 |[[Samsung Galaxy J7 Neo]]|j7velte||A (A/B)|arm64|
 |[[Samsung Galaxy J7 Prime]]|on7xelte||A (A/B)|arm64|
-|[[Samsung Galaxy J8]]|j8y18lte||A|arm_binder64|
+|[[Samsung Galaxy J8]]|j8y18lte||A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy M01]]|m01q|✓|A/B|arm_binder64|
 |[[Samsung Galaxy M11]]|m11q|✓|A/B|arm_binder64|
 |[[Samsung Galaxy M20]]|m20lte|✓|A|arm64|
@@ -375,7 +431,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy Note 8 (Snapdragon)]]|greatqlte|✓|A|arm64|
 |[[Samsung Galaxy Note 9 (Exynos)]]|crownlte|✓|A (A/B after updated to One UI 2.0)|arm64|
 |[[Samsung Galaxy Note 9 (Snapdragon)]]|crownqlte|✓|A (A/B after updated to One UI 2.0)|arm64|
-|[[Samsung Galaxy Note 10 and 10 Plus (Exynos)]]|d1 and d2|✓|A/B|arm64|
+|[[Samsung Galaxy Note 10 and 10 Plus (Exynos)]]|d1s and d2s|✓|A/B|arm64|
 |[[Samsung Galaxy Note 10 and 10 Plus (Snapdragon)]]|d1q and d2q|✓|A/B|arm64|
 |[[Samsung Galaxy Note 20 and 20 Ultra (Exynos)]]|c1 and c2|✓|A/B|arm64|
 |[[Samsung Galaxy Note 20 and 20 Ultra (Snapdragon)]]|c1q and c2q|✓|A/B|arm64|
@@ -432,7 +488,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sony Xperia 10 and 10 Plus]]|kirin and mermaid|✓|A/B|arm64|
 |[[Sony Xperia 10 mk2]]|pdx201|✓|A/B|arm64|
 |[[Sony Xperia 10 mk3]]|n/a|✓|A/B|arm64|
-|[[Sony Xperia X]]|suzu||A (A/B when updated to Android 11)|arm64|
+|[[Sony Xperia X]]|suzu||A (A/B when updated to Android 10)|arm64|
 |[[Sony Xperia X Compact]]|suzu||A/B|arm64|
 |[[Sony Xperia X Performance]]|dora||A (A/B when updated to Android 10)|arm64|
 |[[Sony Xperia XA1, XA1 Plus and XA1 Ultra]]|n/a|✓|A|arm64|
@@ -525,6 +581,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi A2]]|jasmine|✓|A/B|arm64|
 |[[Xiaomi Mi A2 Lite]]|daisy|✓|A/B|arm64|
 |[[Xiaomi Mi A3]]|laurel|✓|A/B|arm64|
+|[[Xiaomi Mi Box S]]|n/a|✓|A/B|arm_binder64|
 |[[Xiaomi Mi CC9 / 9 Lite]]|pyxis / vela|✓|A/B|arm64|
 |[[Xiaomi Mi CC9 Pro / Note 10 Pro]]|tucana|✓|A/B|arm64|
 |[[Xiaomi Mi CC9e]]|laurus|✓|||
