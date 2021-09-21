@@ -1,20 +1,20 @@
-![GSI-Treble](https://i.imgur.com/bcMIpYj.png)
+![android GSI](https://i.imgur.com/cJJ0zxQ.png)
 ### What is Project Treble, GSI, etc?
 Here's [[Frequently Asked Questions (FAQ)]].
 
 ### Device List
-
 Devices where someone has claimed to have successfully booted a version of phh's generic system image are recorded here.  The level of hardware support (e.g. Wi-Fi, NFC, Bluetooth...) may vary; please refer to the device-specific page for comments on hardware support.
 
-**Device testers/maintainers:**  In additional to hardware support information, please record or give a pointer to at least one known-good factory-image/system-image configuration in a device-specific page (i.e. when a system image successfully boots on your device, please let others know what system image you used and what factory image you flashed over top of, and also any special flashing instructions).  There is a device-specific wiki template here:  [[New-Devices-Template-WIP]].
+**Device testers/maintainers:**  In addition to hardware support information, please record or give a pointer to at least one known-good factory-image/system-image configuration in a device-specific page (i.e. when a system image successfully boots on your device, please let others know what system image you used and what factory image you flashed over top of, and also any special flashing instructions).  There is a device-specific wiki template here:  [[New-Devices-Template-WIP]].
 
-**ROMs:** Check available GSI ROMs here [[Generic System Image (GSI) list]].
+**ROMs:** Check available GSI ROMs here [[Generic System Image (GSI) list]]
 
 **How to build a GSI?** : Check this guide here [[How to build a GSI?]]
 
 **How to create a device overlay?** : Check this guide here [[How to create an overlay?]]
 
-**Why should I use GSI for A/B devices to some A-only devices?** : On Android 9, Google changed the requirements and all devices shipped with Android 9 must use "[system-as-root](https://source.android.com/devices/bootloader/system-as-root)". Before this change, only A/B devices were system-as-root and GSI name was separated by A-only and A/B. For this historical reasons, you have to use GSI for A/B on the devices shipped with Android 9+.
+**Why should I use GSI for A/B devices to some A-only devices?** : On Android 9, Google changed the requirements and all devices shipped with Android 9 must use "[system-as-root](https://source.android.com/devices/bootloader/system-as-root)". Before this change, only A/B devices were system-as-root and GSI name was separated by A-only and A/B. For this historical reasons, you have to use GSI for A/B on the devices shipped with Android 9+..
+
 
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
@@ -415,39 +415,54 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sony Xperia XZ2 and XZ2 Compact]]|akari and apollo|✓|A/B|arm64|
 |[[Sony Xperia XZ3]]|akatsuki|✓|A/B|arm64|
 |[[Sony Xperia Z5]]|sumire||||
-|[[Teclast M20 4G]]|M20_4G|✓|A|arm64|
-|[[Teclast M30]]|n/a|✓|A|arm64|
+|[[Teclast M20 4G]]|M20_4G||A|arm64|
+|[[Teclast M30]]|M30||A|arm64|
+|[[Teclast M30 Pro]]|M30_Pro||||
 |[[Teclast P10HD]]|P10_HD||A/B|arm64|
-|[[Tecno Camon X]]|tecno_ca7|✓|A|arm64|
-|[[Tecno POP 1s Pro (F4 Pro)]]|tecno_f4pro||A|arm|
-|[[Tecno Spark 4 Lite (BB4K)]]|tecno_BB4K||A/B|arm_binder64|
+|[[Tecno Camon X]]|TECNO-CA7|✓|A|arm64|
+|[[Tecno POP 1s Pro (F4 Pro)]]|TECNO-F4Pro||A|arm|
+|[[Tecno POP 2 Power]]|TECNO-B1P||A|arm|
+|[[Tecno Spark 4 Air]]|n/a||A/B|arm_binder64|
+|[[Tecno Spark 4 Lite (BB4K)]]|TECNO-BB4K||A/B|arm_binder64|
+|[[Teracube One]]|v7101o|✓|A/B|arm64|
 |[[TINNO Rakuten Mini]]|C330|✓|A/B|arm64|
 |[[TP-LINK Neffos C9A]]|n/a||A|arm64|
 |[[Ulefone Armor 3 / 3T]]|n/a|||
-|[[Ulefone Armor 6 / 6E]]|armor_6 and armor_6e||A/B|arm64|
-|[[Ulefone Armor X]]|armor_x||A|arm64|
-|[[Umidigi A3]]|a3||A|arm64|
-|[[Umidigi A3 Pro]]|a3_pro||A|arm64|
-|[[Umidigi A5 Pro]]|a5_pro||A/B|arm64|
-|[[Umidigi F1 / F1 Play]]|f1 and f1_play|✓|A/B|arm64|
-|[[Umidigi One]]|n/a||||
-|[[Umidigi One Max]]|one_max||A|arm64|
-|[[Umidigi One Pro]]|one_pro||A|arm64|
-|[[Umidigi Power]]|n/a||A|arm64|
-|[[Umidigi Z2]]|z2||A|arm64|
-|[[Umidigi Z2 Pro]]|z2_pro||||
-|[[Vertex Impress Luck]]|impress_luck||A|arm|
-|[[Wiko Lenny5]]|w_k400|✓ (Go)|A|arm|
-|[[Wiko View Max]]|p200|✓|A|arm|
-|[[Wileyfox Spark / Spark Plus]]|porridge||A|arm (arm_binder64) (arm64)|
+|[[Ulefone Armor 6 / 6E]]|Armor_6 and Armor_6E||A/B|arm64|
+|[[Ulefone Armor 6S]]|Armor_6S||A/B|arm64|
+|[[Ulefone Armor X]]|Armor_x||A|arm64|
+|[[Ulefone Power 5]]|Power_5||A|arm64|
+|[[Umidigi A1 Pro]]|A1_Pro||A|arm64|
+|[[Umidigi A3]]|A3||A|arm64|
+|[[Umidigi A3 Pro]]|A3_Pro||A|arm64|
+|[[Umidigi A5 Pro]]|A5_Pro||A/B|arm64|
+|[[Umidigi A9 Pro]]|A9_Pro||A/B|arm64|
+|[[Umidigi Bison]]|Bison|✓|A/B|arm64|
+|[[Umidigi F1]]|F1||A/B|arm64|
+|[[Umidigi F1 Play]]|F1_Play||A/B|arm64|
+|[[Umidigi F2]]|F2|✓|A/B|arm64|
+|[[Umidigi One]]|One|✓|A|arm64|
+|[[Umidigi One Max]]|One_Max|✓|A|arm64|
+|[[Umidigi One Pro]]|One_Pro|✓|A|arm64|
+|[[Umidigi Power]]|Power|✓|A/B|arm64|
+|[[Umidigi Power 3]]|Power_3|✓|A/B|arm64|
+|[[Umidigi Z2]]|Z2|✓|A|arm64|
+|[[Umidigi Z2 Pro]]|Z2_Pro|✓|A/B|arm64|
+|[[Vertex Impress Luck]]|Impress_Luck|✓|A|arm|
+|[[Vsmart Joy 2+]]|V420A|✓|A/B|arm64|
+|[[Vsmart Joy 3+]]|V430|✓|A/B|arm64|
+|[[Wiko Lenny5]]|w_k400|✓|A|arm|
+|[[Wiko View Max]]|w_p200|✓|A|arm|
+|[[Wileyfox Spark / Spark+]]|porridge||A|arm (arm_binder64) (arm64)|
 |[[Wileyfox Swift]]|crackling||A|arm64|
 |[[Wileyfox Swift 2 / 2 Plus / 2 X]]|marmite||A|arm64|
-|[[Xiaomi Black Shark]]|n/a|✓|A/B|arm64|
+|[[Xiaomi Black Shark]]|shark|✓|A/B|arm64|
 |[[Xiaomi Black Shark Helo]]|n/a|✓|A/B|arm64|
-|[[Xiaomi Black Shark 2]]|n/a|✓|A/B|arm64|
-|[[Xiaomi Black Shark 2 Pro]]|n/a|✓|A/B|arm64|
+|[[Xiaomi Black Shark 2]]|skywalker|✓|A/B|arm64|
+|[[Xiaomi Black Shark 2 Pro]]|darklighter|✓|A/B|arm64|
 |[[Xiaomi Black Shark 3]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Black Shark 3 Pro]]|n/a|✓|A/B|arm64|
+|[[Xiaomi Black Shark 3S]]|n/a|✓|A/B|arm64|
 |[[Xiaomi Mi 3 / Mi 4]]|cancro||A|arm|
 |[[Xiaomi Mi 5]]|gemini||A|arm64|
 |[[Xiaomi Mi 5s]]|capricorn||A|arm64|
@@ -465,38 +480,55 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi 9 Pro 5G]]|сrux|✓|A/B|arm64|
 |[[Xiaomi Mi 9 SE]]|grus|✓|A/B|arm64|
 |[[Xiaomi Mi 10]]|umi|✓|A/B|arm64|
-|[[Xiaomi Mi 10 Lite Zoom]]|vangogh|✓|||
+|[[Xiaomi Mi 10 Lite]]|monet|✓|A/B|arm64|
+|[[Xiaomi Mi 10 Lite Zoom]]|vangogh|✓|A/B|arm64|
 |[[Xiaomi Mi 10 Pro]]|cmi|✓|A/B|arm64|
 |[[Xiaomi Mi 10 Ultra]]|cas|✓|A/B|arm64|
+|[[Xiaomi Mi 10T / 10T Pro]]|apollo|✓|A/B|arm64|
+|[[Xiaomi Mi 10T Lite / 10i]]|gauguin|✓|A/B|arm64|
+|[[Xiaomi Mi 11]]|venus|✓|A/B|arm64|
+|[[Xiaomi Mi 11 Lite]]|courbet|✓|A/B|arm64|
+|[[Xiaomi Mi 11 Lite 5G]]|renoir|✓|A/B|arm64|
+|[[Xiaomi Mi 11 Pro / 11 Ultra]]|star|✓|A/B|arm64|
+|[[Xiaomi Mi 11X / Poco F3]]|alioth|✓|A/B|arm64|
+|[[Xiaomi Mi 11X Pro / Mi 11i / Redmi K40 Pro]]|haydn|✓|A/B|arm64|
 |[[Xiaomi Mi A1]]|tissot||A/B|arm64|
 |[[Xiaomi Mi A2]]|jasmine|✓|A/B|arm64|
 |[[Xiaomi Mi A2 Lite]]|daisy|✓|A/B|arm64|
-|[[Xiaomi Mi A3]]|laurel|✓ (One)|A/B|arm64|
+|[[Xiaomi Mi A3]]|laurel|✓|A/B|arm64|
+|[[Xiaomi Mi CC9 / 9 Lite]]|pyxis / vela|✓|A/B|arm64|
+|[[Xiaomi Mi CC9 Pro / Note 10 Pro]]|tucana|✓|A/B|arm64|
+|[[Xiaomi Mi CC9e]]|laurus|✓|||
 |[[Xiaomi Mi Max 2]]|oxygen||A|arm64|
-|[[Xiaomi Mi Max 3]]|nitrogen|✓|A|arm64|
+|[[Xiaomi Mi Max 3]]|nitrogen|✓|A (A/B when updated to Android 11)|arm64|
 |[[Xiaomi Mi MIX]]|lithium||A|arm64|
-|[[Xiaomi Mi MIX 2]]|chiron||A|arm64|
+|[[Xiaomi Mi MIX 2]]|chiron||A (A/B when updated to Android 11)|arm64|
 |[[Xiaomi Mi MIX 2s]]|polaris|✓|A|arm64|
 |[[Xiaomi Mi MIX 3]]|perseus|✓|A/B|arm64|
 |[[Xiaomi Mi MIX 3 5G]]|andromeda|✓|A/B|arm64|
+|[[Xiaomi Mi MIX Fold]]|cetus|✓|A/B|arm64|
 |[[Xiaomi Mi Note 2]]|scorpio||A|arm64|
 |[[Xiaomi Mi Note 3]]|jason||A|arm64|
 |[[Xiaomi Mi Note 10 / CC9 Pro]]|tucana|✓|A/B|arm64|
 |[[Xiaomi Mi Note 10 Lite]]|toco|✓|A/B|arm64|
 |[[Xiaomi Mi Pad 4 / 4 Plus]]|clover|✓|A|arm64|
 |[[Xiaomi Mi Play]]|lotus||A|arm64|
-|[[Xiaomi Pocophone F1 (Poco F1)]]|beryllium|✓|A|arm64|
-|[[Xiaomi Pocophone M2 (Poco M2)]]|shiva|✓|||
-|[[Xiaomi Pocophone M2 Pro (Poco M2 Pro)]]|gram|✓|||
-|[[Xiaomi Pocophone X3 (Poco X3)]]|surya|✓|A/B|arm64|
+|[[Xiaomi Poco F1]]|beryllium|✓|A|arm64|
+|[[Xiaomi Poco M2]]|shiva|✓|A/B|arm64|
+|[[Xiaomi Poco M2 Pro]]|gram|✓|A/B|arm64|
+|[[Xiaomi Poco M3]]|citrus|✓|A/B|arm64|
+|[[Xiaomi Poco X3]]|karna|✓|A/B|arm64|
+|[[Xiaomi Poco X3 GT / Redmi Note 10 Pro 5G]]|chopin|✓|A/B|arm64|
+|[[Xiaomi Poco X3 NFC]]|surya|✓|A/B|arm64|
+|[[Xiaomi Poco X3 Pro]]|vayu|✓|A/B|arm64|
 |[[Xiaomi Redmi 3 / 3 Pro]]|ido||A|arm64|
 |[[Xiaomi Redmi 3S / Prime / 3X]]|land||A|arm64|
 |[[Xiaomi Redmi 4 Prime / Pro]]|markw||A|arm64|
-|[[Xiaomi Redmi 4A]]|rolex||A|arm64|
+|[[Xiaomi Redmi 4A]]|rolex||A (A/B when updated to Android 10)|arm64|
 |[[Xiaomi Redmi 4X]]|santoni||A|arm64|
 |[[Xiaomi Redmi 5]]|rosy||A|arm64|
 |[[Xiaomi Redmi 5 Plus / Note 5 (India)]]|vince||A|arm64|
-|[[Xiaomi Redmi 5A]]|riva||A|arm64|
+|[[Xiaomi Redmi 5A]]|riva||A (A/B when updated to Android 10)|arm64|
 |[[Xiaomi Redmi 6]]|cereus|✓|A (A/B when updated to Android 9)|arm (arm_binder64)|
 |[[Xiaomi Redmi 6 Pro]]|sakura|✓|A|arm64|
 |[[Xiaomi Redmi 6A]]|cactus|✓|A (A/B when updated to Android 9)|arm (arm_binder64)|
@@ -505,10 +537,11 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi 8]]|olive|✓|A/B|arm64|
 |[[Xiaomi Redmi 8A]]|olivelite|✓|A/B|arm_binder64|
 |[[Xiaomi Redmi 8A Pro / 8A Dual]]|olivewood|✓|||
-|[[Xiaomi Redmi 9 / Prime]]|lancelot|✓|A/B|arm64|
-|[[Xiaomi Redmi 9A / 9AT]]|dandelion|✓|||
-|[[Xiaomi Redmi 9C]]|angelica|✓|||
-|[[Xiaomi Redmi 10X / Note 9]]|merlin|✓|A/B|arm64|
+|[[Xiaomi Redmi 9 / 9 Prime]]|lancelot|✓|A/B|arm64|
+|[[Xiaomi Redmi 9A / 9AT]]|dandelion|✓|A/B|arm_binder64|
+|[[Xiaomi Redmi 9C NFC]]|angelican|✓|A/B|arm_binder64|
+|[[Xiaomi Redmi 9T / 9 Power]]|lime|✓|A/B|arm64|
+|[[Xiaomi Redmi 10X / Redmi Note 9]]|merlin|✓|A/B|arm64|
 |[[Xiaomi Redmi 10X 5G]]|atom|✓|||
 |[[Xiaomi Redmi 10X Pro]]|bomb|✓|||
 |[[Xiaomi Redmi Go]]|tiare|✓ (Go)|A|arm|
@@ -519,11 +552,15 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi K30 5G / K30i 5G]]|picasso|✓|A/B|arm64|
 |[[Xiaomi Redmi K30 Pro / Poco F2 Pro]]|lmi|✓|A/B|arm64|
 |[[Xiaomi Redmi K30 Ultra]]|cezanne|✓|A/B|arm64|
+|[[Xiaomi Redmi K30S Ultra / Mi 10T / Mi 10T Pro]]|apollo|✓|A/B|arm64|
+|[[Xiaomi Redmi K40 / Poco F3 / Mi 11X]]|alioth|✓|A/B|arm64|
+|[[Xiaomi Redmi K40 Gaming / Poco F3 GT]]|ares|✓|A/B|arm64|
+|[[Xiaomi Redmi K40 Pro / Mi 11i / Mi 11X Pro]]|haydn|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 3 (Snapdragon)]]|kenzo||A|arm64|
 |[[Xiaomi Redmi Note 4 (Snapdragon)]]|mido||A|arm64|
 |[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
-|[[Xiaomi Redmi Note 5A / Prime]]|ugg|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 5A Lite]]|ugglite|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 5A Prime / Redmi Y1 (India)]]|ugg|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 6 Pro]]|tulip|✓|A|arm64|
 |[[Xiaomi Redmi Note 7]]|lavender|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 7 Pro]]|violet|✓|A/B|arm64|
@@ -531,24 +568,40 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 8 Pro]]|begonia|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 8T]]|willow|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9 Pro]]|joyeuse|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9 Pro 5G / Mi 10i / Mi 10T Lite]]|gauguin|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9 Pro Max]]|excalibur|✓|A/B|arm64|
-|[[Xiaomi Redmi Note 9S]]|curtana|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9S/ 9 Pro (India)]]|curtana|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9T / 9 5G]]|cannon|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 10]]|mojito|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 10 5G / Poco M3 Pro]]|camellia|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 10 Pro / 10 Pro Max]]|sweet|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 10 Pro 5G / Poco X3 GT]]|chopin|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 10S]]|rosemary|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
 |[[Yandex Phone]]|amber|✓|A/B|arm64|
 |[[ZTE A530]]|p639t10||A|arm64|
 |[[ZTE Axon 7]]|axon7 / ailsa_ii||A|arm64|
-|[[ZTE Axon 9 Pro]]|n/a|✓||arm64|
-|[[ZTE Axon 10 Pro]]|n/a|✓|A/B|arm64|
-|[[ZTE Blade A3 (2019)]]|z3051t|✓|A/B|arm_binder64|
+|[[ZTE Axon 9 Pro]]|p845a01|✓||arm64|
+|[[ZTE Axon 10 Pro]]|p855a01|✓|A/B|arm64|
+|[[ZTE Blade 20 Smart]]|p671f50|✓|A/B|arm64|
+|[[ZTE Blade A3 (2019)]]|p932f20|✓|A/B|arm_binder64|
+|[[ZTE Blade A7 (2020)]]|p662f02|✓|A/B|arm_binder64|
 |[[ZTE Blade V9]]|p450f10||A|arm64|
 |[[ZTE Blade V9 Vita]]|p840f03||A|arm64|
-|[[ZTE Blade V10]]|n/a|✓|A/B|arm64|
+|[[ZTE Blade V10]]|p671f20|✓|A/B|arm64|
 |[[ZTE Nubia Mini 5G]]|tp1803|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic]]|nx609j|✓|A|arm64|
 |[[ZTE Nubia Red Magic 3]]|nx629j|✓|A/B|arm64|
+|[[ZTE Nubia Red Magic 3S]]|n/a|✓|A/B|arm64|
+|[[ZTE Nubia Red Magic 5G]]|nx659j|✓|A/B|arm64|
+|[[ZTE Nubia Red Magic 6 / 6 Pro]]|nx669j|✓|A/B|arm64|
+|[[ZTE Nubia Red Magic Mars]]|nx619j|✓|A/B|arm64|
+|[[ZTE Nubia X]]|nx616j|✓|||
 |[[ZTE Nubia Z9 Max]]|nx512j||A|arm64|
 |[[ZTE Nubia Z9 Mini]]|nx511j||A|arm64|
-|[[ZTE Nubia Z17 and Z17s]]|nx563j and nx595j||A|arm64|
-|[[ZTE Nubia Z18]]|nx606j||A|arm64|
-|[[ZTE Nubia Z18 Mini]]|nx611j||A|arm64|
+|[[ZTE Nubia Z17]]|nx563j||A|arm64|
+|[[ZTE Nubia Z17s]]|nx595j||A|arm64|
+|[[ZTE Nubia Z18]]|nx606j|✓|A|arm64|
+|[[ZTE Nubia Z18 Mini]]|nx611j|✓|A|arm64|
+|[[ZTE Nubia Z20]]|nx627j|✓|A/B|arm64|
 |[[ZUK Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
