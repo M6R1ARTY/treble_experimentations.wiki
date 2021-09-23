@@ -120,12 +120,16 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Google Pixel 4]]|flame|✓|A/B|arm64|
 |[[Google Pixel 4 XL]]|coral|✓|A/B|arm64|
 |[[Google Pixel 4a]]|sunfish|✓|A/B|arm64|
-|[[Google Pixel 4a 5G]]|n/a|✓|A/B|arm64|
-|[[Google Pixel 5]]|n/a|✓|A/B|arm64|
-|[[HomTom S99]]|n/a|✓|A|arm64|
-|[[HTC U11 Life]]|ocl|✓|A/B|arm64|
-|[[HTC U11 Plus]]|ocm|✓|A|arm64|
-|[[HTC U12 Plus]]|ime|✓|A/B|arm64|
+|[[Google Pixel 4a 5G]]|bramble|✓|A/B|arm64|
+|[[Google Pixel 5]]|redfin|✓|A/B|arm64|
+|[[Google Pixel 5a]]|barbet|✓|A/B|arm64|
+|[[HomTom S99]]|S99|✓|A|arm64|
+|[[HTC Exodus 1]]|EXO|✓|A/B|arm64|
+|[[HTC U11]]|OCN||A|arm64|
+|[[HTC U11 Life]]|OCL|✓|A/B|arm64|
+|[[HTC U11+]]|OCM|✓|A|arm64|
+|[[HTC U12 Life]]|IML|✓|A|arm64|
+|[[HTC U12+]]|IME|✓|A/B|arm64|
 |[[Huawei Honor 6X]]|berlin / bln|✓|A|arm64|
 |[[Huawei Honor 7A]]|dua|✓|A|arm64|
 |[[Huawei Honor 7A Pro]]|n/a|✓|A|arm64|
@@ -179,7 +183,10 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Infinix Hot 8]]|x650|✓|A/B|arm_binder64|
 |[[Infinix Note 5]]|x604|✓|A/B|arm64|
 |[[Infinix Note 6]]|x610|✓|A/B|arm64|
+|[[Infinix Note 7]]|x690|✓|A/B|arm64|
+|[[Infinix Note 8]]|x692|✓|A/B|arm64|
 |[[Infinix Zero 6]]|x620|✓|A/B|arm64|
+|[[Infinix Zero 8]]|x687|✓|A/B|arm64|
 |[[INOI 2 Lite]]|n/a|✓|A|arm|
 |[[Itel A32F]]|f8007|✓ (Go)|A|arm|
 |[[Jinga Start LTE]]|ji50ag1_169hp|✓|A|arm|
@@ -200,7 +207,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[LeEco Le 2]]|s2||A|arm64|
 |[[LeEco Le Max 2]]|x2||A|arm64|
 |[[LeEco Le Pro 3]]|zl1||A|arm64|
-|[[Lenovo K5 Note (2018) / K9 Note]]|L38012|✓|A|arm64|
+|[[Lenovo K5 Note / K9 Note]]|L38012|✓|A|arm64|
 |[[Lenovo K5 Play]]|L38011|✓|A|arm64|
 |[[Lenovo K5 Pro]]|L38041|✓|A|arm64|
 |[[Lenovo K6 / K6 Power]]|karate||A|arm64|
@@ -208,20 +215,25 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Lenovo K8 Note]]|manning||A|arm64|
 |[[Lenovo P2]]|kuntao||A|arm64|
 |[[Lenovo S5]]|seoul|✓|A|arm64|
+|[[Lenovo Tab M8]]|n/a|✓|A/B|arm64|
+|[[Lenovo Tab V7]]|n/a|✓|A/B|arm64|
 |[[Lenovo Vibe A Plus]]|a1010a20||A|arm|
 |[[Lenovo Z5]]|jd2018|✓|A/B|arm64|
 |[[Lenovo Z5 Pro GT]]|heart|✓|A/B|arm64|
 |[[Lenovo Z5s]]|jd2019|✓|A/B|arm64|
 |[[Lenovo Z6]]|jd2020|✓|A/B|arm64|
+|[[Lenovo Z6 Lite / K10 Note]]|kunlun2|✓|A/B|arm64|
 |[[Lenovo Z6 Pro]]|zippo|✓|A/B|arm64|
-|[[Lenovo Z6 Youth Edition]]|kunlun2|✓|A/B|arm64|
 |[[LG G7 ThinQ]]|judyln|✓|A/B|arm64|
 |[[LG G8 ThinQ]]|alphalm|✓|A/B|arm64|
+|[[LG G8s ThinQ]]|betalm|✓|A/B|arm64|
+|[[LG G8X ThinQ]]|mh2lm|✓|A/B|arm64|
 |[[LG K7]]|m13g||A|arm|
-|[[LG V30 / V30 Plus]]|joan|✓|A|arm64|
+|[[LG V30 / V30+]]|joan|✓|A|arm64|
 |[[LG V35 ThinQ]]|judyp|✓|||
-|[[LG V40 ThinQ]]|judypn|✓|||
+|[[LG V40 ThinQ]]|judypn|✓|A/B|arm64|
 |[[LG V50 ThinQ]]|flashlm|✓|A/B|arm64|
+|[[LG V60 ThinQ]]|timelm|✓|A/B|arm64|
 |[[Meizu 16s]]|m1971|✓|A/B|arm64|
 |[[Meizu 16s Pro]]|m1973|✓|A/B|arm64|
 |[[Meizu 16T]]|m1928|✓|A/B|arm64|
@@ -366,6 +378,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Realme C3 / Narzo 10A]]|RMX2020|✓|A/B|arm64|
 |[[Realme C11]]|RMX2185|✓|A/B|arm64|
 |[[Realme C12]]|RMX2189|✓|A/B|arm64|
+|[[Realme GT]]|RMX2202|✓|A/B|arm64|
 |[[Realme Narzo 30A]]|RMX3171|✓|A/B|arm64|
 |[[Realme U1]]|RMX1831|✓|||
 |[[Realme X]]|RMX1901|✓|A/B|arm64|
